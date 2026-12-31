@@ -1,0 +1,3598 @@
+{
+  "mapVersion": "world-v1",
+  "naturalEarthVersion": "5.1.1",
+  "scope": "193 UN members plus Holy See and Palestine",
+  "sources": [
+    {
+      "file": "ne_50m_admin_0_countries.zip",
+      "url": "https://naciscdn.org/naturalearth/50m/cultural/ne_50m_admin_0_countries.zip",
+      "sha256": "5fed433373581fa648920435f937d95f2d3c0200e067409c6478dcdf1b853139"
+    },
+    {
+      "file": "ne_50m_admin_0_tiny_countries.zip",
+      "url": "https://naciscdn.org/naturalearth/50m/cultural/ne_50m_admin_0_tiny_countries.zip",
+      "sha256": "e6b63e61220a65a78dfddd67cdec3aadd1e335e904de12c98442e693e62ce9d2"
+    }
+  ],
+  "views": {
+    "World": {
+      "projection": "naturalEarth1",
+      "rotate": [
+        0,
+        0
+      ],
+      "extent": [
+        -180,
+        -85,
+        180,
+        85
+      ]
+    },
+    "Africa": {
+      "projection": "mercator",
+      "rotate": [
+        0,
+        0
+      ],
+      "extent": [
+        -22,
+        -36,
+        57,
+        38
+      ]
+    },
+    "Asia": {
+      "projection": "mercator",
+      "rotate": [
+        -90,
+        0
+      ],
+      "extent": [
+        -65,
+        -13,
+        100,
+        77
+      ]
+    },
+    "Europe": {
+      "projection": "mercator",
+      "rotate": [
+        -15,
+        0
+      ],
+      "extent": [
+        -40,
+        34,
+        37,
+        72
+      ]
+    },
+    "North America": {
+      "projection": "mercator",
+      "rotate": [
+        100,
+        0
+      ],
+      "extent": [
+        -70,
+        5,
+        48,
+        78
+      ]
+    },
+    "South America": {
+      "projection": "mercator",
+      "rotate": [
+        60,
+        0
+      ],
+      "extent": [
+        -23,
+        -57,
+        28,
+        14
+      ]
+    },
+    "Oceania": {
+      "projection": "mercator",
+      "rotate": [
+        -170,
+        0
+      ],
+      "extent": [
+        -63,
+        -49,
+        43,
+        25
+      ]
+    }
+  },
+  "countries": [
+    {
+      "countryId": "AFG",
+      "name": "Afghanistan",
+      "sourceIds": [
+        "AFG"
+      ],
+      "view": "Asia",
+      "focus": [
+        66.496586,
+        34.164262
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "AGO",
+      "name": "Angola",
+      "sourceIds": [
+        "AGO"
+      ],
+      "view": "Africa",
+      "focus": [
+        17.984249,
+        -12.182762
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "ALB",
+      "name": "Albania",
+      "sourceIds": [
+        "ALB"
+      ],
+      "view": "Europe",
+      "focus": [
+        20.11384,
+        40.654855
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "AND",
+      "name": "Andorra",
+      "sourceIds": [
+        "AND"
+      ],
+      "view": "Europe",
+      "focus": [
+        1.539409,
+        42.547643
+      ],
+      "marker": [
+        1.5476981635184188,
+        42.536812706414025
+      ],
+      "insetOffset": [
+        -24,
+        -20
+      ]
+    },
+    {
+      "countryId": "ARE",
+      "name": "United Arab Emirates",
+      "sourceIds": [
+        "ARE"
+      ],
+      "view": "Asia",
+      "focus": [
+        54.547256,
+        23.466285
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "ARG",
+      "name": "Argentina",
+      "sourceIds": [
+        "ARG"
+      ],
+      "view": "South America",
+      "focus": [
+        -64.173331,
+        -33.501159
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "ARM",
+      "name": "Armenia",
+      "sourceIds": [
+        "ARM"
+      ],
+      "view": "Asia",
+      "focus": [
+        44.800564,
+        40.459077
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "ATG",
+      "name": "Antigua and Barbuda",
+      "sourceIds": [
+        "ATG"
+      ],
+      "view": "North America",
+      "focus": [
+        -61.790612,
+        17.352249
+      ],
+      "marker": [
+        -61.78580425747009,
+        17.07294215812044
+      ],
+      "insetOffset": [
+        24,
+        -20
+      ]
+    },
+    {
+      "countryId": "AUS",
+      "name": "Australia",
+      "sourceIds": [
+        "AUS"
+      ],
+      "view": "Oceania",
+      "focus": [
+        134.04972,
+        -24.129522
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "AUT",
+      "name": "Austria",
+      "sourceIds": [
+        "AUT"
+      ],
+      "view": "Europe",
+      "focus": [
+        14.130515,
+        47.518859
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "AZE",
+      "name": "Azerbaijan",
+      "sourceIds": [
+        "AZE"
+      ],
+      "view": "Asia",
+      "focus": [
+        47.210994,
+        40.402387
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "BDI",
+      "name": "Burundi",
+      "sourceIds": [
+        "BDI"
+      ],
+      "view": "Africa",
+      "focus": [
+        29.917086,
+        -3.332836
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "BEL",
+      "name": "Belgium",
+      "sourceIds": [
+        "BEL"
+      ],
+      "view": "Europe",
+      "focus": [
+        4.800448,
+        50.785392
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "BEN",
+      "name": "Benin",
+      "sourceIds": [
+        "BEN"
+      ],
+      "view": "Africa",
+      "focus": [
+        2.352018,
+        10.324775
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "BFA",
+      "name": "Burkina Faso",
+      "sourceIds": [
+        "BFA"
+      ],
+      "view": "Africa",
+      "focus": [
+        -1.36388,
+        12.673048
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "BGD",
+      "name": "Bangladesh",
+      "sourceIds": [
+        "BGD"
+      ],
+      "view": "Asia",
+      "focus": [
+        89.684963,
+        24.214956
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "BGR",
+      "name": "Bulgaria",
+      "sourceIds": [
+        "BGR"
+      ],
+      "view": "Europe",
+      "focus": [
+        25.15709,
+        42.508785
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "BHR",
+      "name": "Bahrain",
+      "sourceIds": [
+        "BHR"
+      ],
+      "view": "Asia",
+      "focus": [
+        50.554816,
+        26.055972
+      ],
+      "marker": [
+        50.553638136605,
+        26.06944265390905
+      ],
+      "insetOffset": [
+        24,
+        16
+      ]
+    },
+    {
+      "countryId": "BHS",
+      "name": "The Bahamas",
+      "sourceIds": [
+        "BHS"
+      ],
+      "view": "North America",
+      "focus": [
+        -77.146688,
+        26.401789
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "BIH",
+      "name": "Bosnia and Herzegovina",
+      "sourceIds": [
+        "BIH"
+      ],
+      "view": "Europe",
+      "focus": [
+        18.06841,
+        44.091051
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "BLR",
+      "name": "Belarus",
+      "sourceIds": [
+        "BLR"
+      ],
+      "view": "Europe",
+      "focus": [
+        28.417701,
+        53.821888
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "BLZ",
+      "name": "Belize",
+      "sourceIds": [
+        "BLZ"
+      ],
+      "view": "North America",
+      "focus": [
+        -88.712962,
+        17.202068
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "BOL",
+      "name": "Bolivia",
+      "sourceIds": [
+        "BOL"
+      ],
+      "view": "South America",
+      "focus": [
+        -64.593433,
+        -16.666015
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "BRA",
+      "name": "Brazil",
+      "sourceIds": [
+        "BRA"
+      ],
+      "view": "South America",
+      "focus": [
+        -49.55945,
+        -12.098687
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "BRB",
+      "name": "Barbados",
+      "sourceIds": [
+        "BRB"
+      ],
+      "view": "North America",
+      "focus": [
+        -59.568966,
+        13.163709
+      ],
+      "marker": [
+        -59.554305983838844,
+        13.174672374462602
+      ],
+      "insetOffset": [
+        24,
+        20
+      ]
+    },
+    {
+      "countryId": "BRN",
+      "name": "Brunei",
+      "sourceIds": [
+        "BRN"
+      ],
+      "view": "Asia",
+      "focus": [
+        114.551943,
+        4.448298
+      ],
+      "marker": [
+        114.56745460338925,
+        4.434669496170784
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "BTN",
+      "name": "Bhutan",
+      "sourceIds": [
+        "BTN"
+      ],
+      "view": "Asia",
+      "focus": [
+        90.040294,
+        27.536685
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "BWA",
+      "name": "Botswana",
+      "sourceIds": [
+        "BWA"
+      ],
+      "view": "Africa",
+      "focus": [
+        24.179216,
+        -22.102634
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "CAF",
+      "name": "Central African Republic",
+      "sourceIds": [
+        "CAF"
+      ],
+      "view": "Africa",
+      "focus": [
+        20.906897,
+        6.989681
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "CAN",
+      "name": "Canada",
+      "sourceIds": [
+        "CAN"
+      ],
+      "view": "North America",
+      "focus": [
+        -101.9107,
+        60.324287
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "CHE",
+      "name": "Switzerland",
+      "sourceIds": [
+        "CHE"
+      ],
+      "view": "Europe",
+      "focus": [
+        7.463965,
+        46.719114
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "CHL",
+      "name": "Chile",
+      "sourceIds": [
+        "CHL"
+      ],
+      "view": "South America",
+      "focus": [
+        -72.318871,
+        -38.151771
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "CHN",
+      "name": "People's Republic of China",
+      "sourceIds": [
+        "CHN"
+      ],
+      "view": "Asia",
+      "focus": [
+        106.337289,
+        32.498178
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "CIV",
+      "name": "Ivory Coast",
+      "sourceIds": [
+        "CIV"
+      ],
+      "view": "Africa",
+      "focus": [
+        -5.568618,
+        7.49139
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "CMR",
+      "name": "Cameroon",
+      "sourceIds": [
+        "CMR"
+      ],
+      "view": "Africa",
+      "focus": [
+        12.473488,
+        4.585041
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "COD",
+      "name": "Democratic Republic of the Congo",
+      "sourceIds": [
+        "COD"
+      ],
+      "view": "Africa",
+      "focus": [
+        23.458829,
+        -1.858167
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "COG",
+      "name": "Republic of the Congo",
+      "sourceIds": [
+        "COG"
+      ],
+      "view": "Africa",
+      "focus": [
+        15.9005,
+        0.142331
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "COL",
+      "name": "Colombia",
+      "sourceIds": [
+        "COL"
+      ],
+      "view": "South America",
+      "focus": [
+        -73.174347,
+        3.373111
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "COM",
+      "name": "Comoros",
+      "sourceIds": [
+        "COM"
+      ],
+      "view": "Africa",
+      "focus": [
+        43.318094,
+        -11.727683
+      ],
+      "marker": [
+        43.337943198143535,
+        -11.715555516231973
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "CPV",
+      "name": "Cape Verde",
+      "sourceIds": [
+        "CPV"
+      ],
+      "view": "Africa",
+      "focus": [
+        -23.639434,
+        15.074761
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "CRI",
+      "name": "Costa Rica",
+      "sourceIds": [
+        "CRI"
+      ],
+      "view": "North America",
+      "focus": [
+        -84.077922,
+        10.0651
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "CUB",
+      "name": "Cuba",
+      "sourceIds": [
+        "CUB"
+      ],
+      "view": "North America",
+      "focus": [
+        -77.975855,
+        21.334024
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "CYP",
+      "name": "Cyprus",
+      "sourceIds": [
+        "CYP"
+      ],
+      "view": "Asia",
+      "focus": [
+        33.084182,
+        34.913329
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "CZE",
+      "name": "Czech Republic",
+      "sourceIds": [
+        "CZE"
+      ],
+      "view": "Europe",
+      "focus": [
+        15.377555,
+        49.882364
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "DEU",
+      "name": "Germany",
+      "sourceIds": [
+        "DEU"
+      ],
+      "view": "Europe",
+      "focus": [
+        9.678348,
+        50.961733
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "DJI",
+      "name": "Djibouti",
+      "sourceIds": [
+        "DJI"
+      ],
+      "view": "Africa",
+      "focus": [
+        42.498825,
+        11.976343
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "DMA",
+      "name": "Dominica",
+      "sourceIds": [
+        "DMA"
+      ],
+      "view": "North America",
+      "focus": [
+        -61.344958,
+        15.458829
+      ],
+      "marker": [
+        -61.35367574406672,
+        15.431584086663634
+      ],
+      "insetOffset": [
+        24,
+        -20
+      ]
+    },
+    {
+      "countryId": "DNK",
+      "name": "Denmark",
+      "sourceIds": [
+        "DNK"
+      ],
+      "view": "Europe",
+      "focus": [
+        9.018163,
+        55.966965
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "DOM",
+      "name": "Dominican Republic",
+      "sourceIds": [
+        "DOM"
+      ],
+      "view": "North America",
+      "focus": [
+        -70.653998,
+        19.104137
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "DZA",
+      "name": "Algeria",
+      "sourceIds": [
+        "DZA"
+      ],
+      "view": "Africa",
+      "focus": [
+        2.808241,
+        27.397406
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "ECU",
+      "name": "Ecuador",
+      "sourceIds": [
+        "ECU"
+      ],
+      "view": "South America",
+      "focus": [
+        -78.188375,
+        -1.259076
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "EGY",
+      "name": "Egypt",
+      "sourceIds": [
+        "EGY"
+      ],
+      "view": "Africa",
+      "focus": [
+        29.445837,
+        26.186173
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "ERI",
+      "name": "Eritrea",
+      "sourceIds": [
+        "ERI"
+      ],
+      "view": "Africa",
+      "focus": [
+        38.285566,
+        15.787401
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "ESP",
+      "name": "Spain",
+      "sourceIds": [
+        "ESP"
+      ],
+      "view": "Europe",
+      "focus": [
+        -3.464718,
+        40.090953
+      ],
+      "marker": [
+        -16.592772263568634,
+        28.228989968662177
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "EST",
+      "name": "Estonia",
+      "sourceIds": [
+        "EST"
+      ],
+      "view": "Europe",
+      "focus": [
+        25.867126,
+        58.724865
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "ETH",
+      "name": "Ethiopia",
+      "sourceIds": [
+        "ETH"
+      ],
+      "view": "Africa",
+      "focus": [
+        39.0886,
+        8.032795
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "FIN",
+      "name": "Finland",
+      "sourceIds": [
+        "FIN"
+      ],
+      "view": "Europe",
+      "focus": [
+        27.276449,
+        63.252361
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "FJI",
+      "name": "Fiji",
+      "sourceIds": [
+        "FJI"
+      ],
+      "view": "Oceania",
+      "focus": [
+        177.975427,
+        -17.826099
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "FRA",
+      "name": "France",
+      "sourceIds": [
+        "FRA"
+      ],
+      "view": "Europe",
+      "focus": [
+        2.3,
+        46.6
+      ],
+      "marker": [
+        -61.02968681319601,
+        14.684815740954434
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "FSM",
+      "name": "Federated States of Micronesia",
+      "sourceIds": [
+        "FSM"
+      ],
+      "view": "Oceania",
+      "focus": [
+        158.234019,
+        6.887553
+      ],
+      "marker": [
+        158.2420151934607,
+        6.885941535379288
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "GAB",
+      "name": "Gabon",
+      "sourceIds": [
+        "GAB"
+      ],
+      "view": "Africa",
+      "focus": [
+        11.835939,
+        -0.437739
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "GBR",
+      "name": "United Kingdom",
+      "sourceIds": [
+        "GBR"
+      ],
+      "view": "Europe",
+      "focus": [
+        -2.116346,
+        54.402739
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "GEO",
+      "name": "Georgia",
+      "sourceIds": [
+        "GEO"
+      ],
+      "view": "Asia",
+      "focus": [
+        43.735724,
+        41.870087
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "GHA",
+      "name": "Ghana",
+      "sourceIds": [
+        "GHA"
+      ],
+      "view": "Africa",
+      "focus": [
+        -1.036941,
+        7.717639
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "GIN",
+      "name": "Guinea",
+      "sourceIds": [
+        "GIN"
+      ],
+      "view": "Africa",
+      "focus": [
+        -10.016402,
+        10.618516
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "GMB",
+      "name": "The Gambia",
+      "sourceIds": [
+        "GMB"
+      ],
+      "view": "Africa",
+      "focus": [
+        -14.998318,
+        13.641721
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "GNB",
+      "name": "Guinea-Bissau",
+      "sourceIds": [
+        "GNB"
+      ],
+      "view": "Africa",
+      "focus": [
+        -14.52413,
+        12.163712
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "GNQ",
+      "name": "Equatorial Guinea",
+      "sourceIds": [
+        "GNQ"
+      ],
+      "view": "Africa",
+      "focus": [
+        8.9902,
+        2.333
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "GRC",
+      "name": "Greece",
+      "sourceIds": [
+        "GRC"
+      ],
+      "view": "Europe",
+      "focus": [
+        21.72568,
+        39.492763
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "GRD",
+      "name": "Grenada",
+      "sourceIds": [
+        "GRD"
+      ],
+      "view": "North America",
+      "focus": [
+        -61.680461,
+        12.113156
+      ],
+      "marker": [
+        -61.676858345532594,
+        12.108370660575304
+      ],
+      "insetOffset": [
+        -24,
+        20
+      ]
+    },
+    {
+      "countryId": "GTM",
+      "name": "Guatemala",
+      "sourceIds": [
+        "GTM"
+      ],
+      "view": "North America",
+      "focus": [
+        -90.497134,
+        14.982133
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "GUY",
+      "name": "Guyana",
+      "sourceIds": [
+        "GUY"
+      ],
+      "view": "South America",
+      "focus": [
+        -58.942643,
+        5.124317
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "HND",
+      "name": "Honduras",
+      "sourceIds": [
+        "HND"
+      ],
+      "view": "North America",
+      "focus": [
+        -86.887604,
+        14.794801
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "HRV",
+      "name": "Croatia",
+      "sourceIds": [
+        "HRV"
+      ],
+      "view": "Europe",
+      "focus": [
+        16.37241,
+        45.805799
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "HTI",
+      "name": "Haiti",
+      "sourceIds": [
+        "HTI"
+      ],
+      "view": "North America",
+      "focus": [
+        -72.224051,
+        19.263784
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "HUN",
+      "name": "Hungary",
+      "sourceIds": [
+        "HUN"
+      ],
+      "view": "Europe",
+      "focus": [
+        19.447867,
+        47.086841
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "IDN",
+      "name": "Indonesia",
+      "sourceIds": [
+        "IDN"
+      ],
+      "view": "Asia",
+      "focus": [
+        101.892949,
+        -0.954404
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "IND",
+      "name": "India",
+      "sourceIds": [
+        "IND"
+      ],
+      "view": "Asia",
+      "focus": [
+        79.358105,
+        22.686852
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "IRL",
+      "name": "Ireland",
+      "sourceIds": [
+        "IRL"
+      ],
+      "view": "Europe",
+      "focus": [
+        -7.798588,
+        53.078726
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "IRN",
+      "name": "Iran",
+      "sourceIds": [
+        "IRN"
+      ],
+      "view": "Asia",
+      "focus": [
+        54.931495,
+        32.166225
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "IRQ",
+      "name": "Iraq",
+      "sourceIds": [
+        "IRQ"
+      ],
+      "view": "Asia",
+      "focus": [
+        43.26181,
+        33.09403
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "ISL",
+      "name": "Iceland",
+      "sourceIds": [
+        "ISL"
+      ],
+      "view": "Europe",
+      "focus": [
+        -18.673711,
+        64.779286
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "ISR",
+      "name": "Israel",
+      "sourceIds": [
+        "ISR"
+      ],
+      "view": "Asia",
+      "focus": [
+        34.847915,
+        30.911148
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "ITA",
+      "name": "Italy",
+      "sourceIds": [
+        "ITA"
+      ],
+      "view": "Europe",
+      "focus": [
+        11.076907,
+        44.732482
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "JAM",
+      "name": "Jamaica",
+      "sourceIds": [
+        "JAM"
+      ],
+      "view": "North America",
+      "focus": [
+        -77.318767,
+        18.137124
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "JOR",
+      "name": "Jordan",
+      "sourceIds": [
+        "JOR"
+      ],
+      "view": "Asia",
+      "focus": [
+        36.375991,
+        30.805025
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "JPN",
+      "name": "Japan",
+      "sourceIds": [
+        "JPN"
+      ],
+      "view": "Asia",
+      "focus": [
+        138.44217,
+        36.142538
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "KAZ",
+      "name": "Kazakhstan",
+      "sourceIds": [
+        "KAZ"
+      ],
+      "view": "Asia",
+      "focus": [
+        68.685548,
+        49.054149
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "KEN",
+      "name": "Kenya",
+      "sourceIds": [
+        "KEN"
+      ],
+      "view": "Africa",
+      "focus": [
+        37.907632,
+        0.549043
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "KGZ",
+      "name": "Kyrgyzstan",
+      "sourceIds": [
+        "KGZ"
+      ],
+      "view": "Asia",
+      "focus": [
+        74.532637,
+        41.66854
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "KHM",
+      "name": "Cambodia",
+      "sourceIds": [
+        "KHM"
+      ],
+      "view": "Asia",
+      "focus": [
+        104.50487,
+        12.647584
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "KIR",
+      "name": "Kiribati",
+      "sourceIds": [
+        "KIR"
+      ],
+      "view": "Oceania",
+      "focus": [
+        -157.384577,
+        1.820437
+      ],
+      "marker": [
+        173.13515838316619,
+        1.3642581241877565
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "KNA",
+      "name": "Saint Kitts and Nevis",
+      "sourceIds": [
+        "KNA"
+      ],
+      "view": "North America",
+      "focus": [
+        -62.757975,
+        17.336558
+      ],
+      "marker": [
+        -62.57806596943965,
+        17.147172041872864
+      ],
+      "insetOffset": [
+        -24,
+        -20
+      ]
+    },
+    {
+      "countryId": "KOR",
+      "name": "South Korea",
+      "sourceIds": [
+        "KOR"
+      ],
+      "view": "Asia",
+      "focus": [
+        128.129504,
+        36.384924
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "KWT",
+      "name": "Kuwait",
+      "sourceIds": [
+        "KWT"
+      ],
+      "view": "Asia",
+      "focus": [
+        47.313999,
+        29.413628
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "LAO",
+      "name": "Laos",
+      "sourceIds": [
+        "LAO"
+      ],
+      "view": "Asia",
+      "focus": [
+        102.533912,
+        19.431821
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "LBN",
+      "name": "Lebanon",
+      "sourceIds": [
+        "LBN"
+      ],
+      "view": "Asia",
+      "focus": [
+        35.992892,
+        34.133368
+      ],
+      "marker": [
+        35.808633535679405,
+        33.87448587195502
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "LBR",
+      "name": "Liberia",
+      "sourceIds": [
+        "LBR"
+      ],
+      "view": "Africa",
+      "focus": [
+        -9.460379,
+        6.447177
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "LBY",
+      "name": "Libya",
+      "sourceIds": [
+        "LBY"
+      ],
+      "view": "Africa",
+      "focus": [
+        18.011015,
+        26.638944
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "LCA",
+      "name": "Saint Lucia",
+      "sourceIds": [
+        "LCA"
+      ],
+      "view": "North America",
+      "focus": [
+        -60.980094,
+        13.892371
+      ],
+      "marker": [
+        -60.97796404917631,
+        13.87809676253363
+      ],
+      "insetOffset": [
+        24,
+        -12
+      ]
+    },
+    {
+      "countryId": "LIE",
+      "name": "Liechtenstein",
+      "sourceIds": [
+        "LIE"
+      ],
+      "view": "Europe",
+      "focus": [
+        9.559439,
+        47.111405
+      ],
+      "marker": [
+        9.53913850986504,
+        47.126776082995036
+      ],
+      "insetOffset": [
+        24,
+        -24
+      ]
+    },
+    {
+      "countryId": "LKA",
+      "name": "Sri Lanka",
+      "sourceIds": [
+        "LKA"
+      ],
+      "view": "Asia",
+      "focus": [
+        80.704823,
+        7.581097
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "LSO",
+      "name": "Lesotho",
+      "sourceIds": [
+        "LSO"
+      ],
+      "view": "Africa",
+      "focus": [
+        28.246639,
+        -29.480158
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "LTU",
+      "name": "Lithuania",
+      "sourceIds": [
+        "LTU"
+      ],
+      "view": "Europe",
+      "focus": [
+        24.089932,
+        55.103703
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "LUX",
+      "name": "Luxembourg",
+      "sourceIds": [
+        "LUX"
+      ],
+      "view": "Europe",
+      "focus": [
+        6.07762,
+        49.733732
+      ],
+      "marker": [
+        6.0902558063886545,
+        49.76391928042477
+      ],
+      "insetOffset": [
+        -24,
+        24
+      ]
+    },
+    {
+      "countryId": "LVA",
+      "name": "Latvia",
+      "sourceIds": [
+        "LVA"
+      ],
+      "view": "Europe",
+      "focus": [
+        25.458723,
+        57.066872
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "MAR",
+      "name": "Morocco",
+      "sourceIds": [
+        "MAR"
+      ],
+      "view": "Africa",
+      "focus": [
+        -7.187296,
+        31.650723
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "MCO",
+      "name": "Monaco",
+      "sourceIds": [
+        "MCO"
+      ],
+      "view": "Europe",
+      "focus": [
+        7.398291,
+        43.739652
+      ],
+      "marker": [
+        7.397134554240836,
+        43.75027012745045
+      ],
+      "insetOffset": [
+        -24,
+        20
+      ]
+    },
+    {
+      "countryId": "MDA",
+      "name": "Moldova",
+      "sourceIds": [
+        "MDA"
+      ],
+      "view": "Europe",
+      "focus": [
+        28.487904,
+        47.434999
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "MDG",
+      "name": "Madagascar",
+      "sourceIds": [
+        "MDG"
+      ],
+      "view": "Africa",
+      "focus": [
+        46.704241,
+        -18.628288
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "MDV",
+      "name": "Maldives",
+      "sourceIds": [
+        "MDV"
+      ],
+      "view": "Asia",
+      "focus": [
+        73.507554,
+        4.174441
+      ],
+      "marker": [
+        73.50223056083513,
+        4.186658727806048
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "MEX",
+      "name": "Mexico",
+      "sourceIds": [
+        "MEX"
+      ],
+      "view": "North America",
+      "focus": [
+        -102.289448,
+        23.919988
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "MHL",
+      "name": "Marshall Islands",
+      "sourceIds": [
+        "MHL"
+      ],
+      "view": "Oceania",
+      "focus": [
+        171.193609,
+        7.082568
+      ],
+      "marker": [
+        171.193609,
+        7.082568
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ],
+      "markerSource": "Curated main-island anchor from Natural Earth countries LABEL_X/LABEL_Y; tiny-layer point falls on an outlying island"
+    },
+    {
+      "countryId": "MKD",
+      "name": "North Macedonia",
+      "sourceIds": [
+        "MKD"
+      ],
+      "view": "Europe",
+      "focus": [
+        21.555839,
+        41.558223
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "MLI",
+      "name": "Mali",
+      "sourceIds": [
+        "MLI"
+      ],
+      "view": "Africa",
+      "focus": [
+        -2.038455,
+        18.692713
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "MLT",
+      "name": "Malta",
+      "sourceIds": [
+        "MLT"
+      ],
+      "view": "Europe",
+      "focus": [
+        14.433005,
+        35.892886
+      ],
+      "marker": [
+        14.438179478988388,
+        35.882081031796645
+      ],
+      "insetOffset": [
+        24,
+        20
+      ]
+    },
+    {
+      "countryId": "MMR",
+      "name": "Myanmar",
+      "sourceIds": [
+        "MMR"
+      ],
+      "view": "Asia",
+      "focus": [
+        95.804497,
+        21.573855
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "MNE",
+      "name": "Montenegro",
+      "sourceIds": [
+        "MNE"
+      ],
+      "view": "Europe",
+      "focus": [
+        19.143727,
+        42.803101
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "MNG",
+      "name": "Mongolia",
+      "sourceIds": [
+        "MNG"
+      ],
+      "view": "Asia",
+      "focus": [
+        104.150405,
+        45.997488
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "MOZ",
+      "name": "Mozambique",
+      "sourceIds": [
+        "MOZ"
+      ],
+      "view": "Africa",
+      "focus": [
+        37.83789,
+        -13.94323
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "MRT",
+      "name": "Mauritania",
+      "sourceIds": [
+        "MRT"
+      ],
+      "view": "Africa",
+      "focus": [
+        -9.740299,
+        19.587062
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "MUS",
+      "name": "Mauritius",
+      "sourceIds": [
+        "MUS"
+      ],
+      "view": "Africa",
+      "focus": [
+        57.565848,
+        -20.299506
+      ],
+      "marker": [
+        57.58565995816849,
+        -20.302274672122962
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "MWI",
+      "name": "Malawi",
+      "sourceIds": [
+        "MWI"
+      ],
+      "view": "Africa",
+      "focus": [
+        33.608082,
+        -13.386737
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "MYS",
+      "name": "Malaysia",
+      "sourceIds": [
+        "MYS"
+      ],
+      "view": "Asia",
+      "focus": [
+        113.83708,
+        2.528667
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "NAM",
+      "name": "Namibia",
+      "sourceIds": [
+        "NAM"
+      ],
+      "view": "Africa",
+      "focus": [
+        17.108166,
+        -20.575298
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "NER",
+      "name": "Niger",
+      "sourceIds": [
+        "NER"
+      ],
+      "view": "Africa",
+      "focus": [
+        9.504356,
+        17.446195
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "NGA",
+      "name": "Nigeria",
+      "sourceIds": [
+        "NGA"
+      ],
+      "view": "Africa",
+      "focus": [
+        7.50322,
+        9.439799
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "NIC",
+      "name": "Nicaragua",
+      "sourceIds": [
+        "NIC"
+      ],
+      "view": "North America",
+      "focus": [
+        -85.069347,
+        12.670697
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "NLD",
+      "name": "Netherlands",
+      "sourceIds": [
+        "NLD"
+      ],
+      "view": "Europe",
+      "focus": [
+        5.61144,
+        52.422211
+      ],
+      "marker": [
+        -68.25205710897522,
+        12.182538157764933
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "NOR",
+      "name": "Norway",
+      "sourceIds": [
+        "NOR"
+      ],
+      "view": "Europe",
+      "focus": [
+        9.679975,
+        61.357092
+      ],
+      "marker": [
+        -8.420617438175157,
+        71.02824880643254
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "NPL",
+      "name": "Nepal",
+      "sourceIds": [
+        "NPL"
+      ],
+      "view": "Asia",
+      "focus": [
+        83.639914,
+        28.297925
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "NRU",
+      "name": "Nauru",
+      "sourceIds": [
+        "NRU"
+      ],
+      "view": "Oceania",
+      "focus": [
+        166.932644,
+        -0.520261
+      ],
+      "marker": [
+        166.93748256244703,
+        -0.5230685359761083
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "NZL",
+      "name": "New Zealand",
+      "sourceIds": [
+        "NZL"
+      ],
+      "view": "Oceania",
+      "focus": [
+        172.787,
+        -39.759
+      ],
+      "marker": [
+        -172.4850894267602,
+        -8.564862441025753
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "OMN",
+      "name": "Oman",
+      "sourceIds": [
+        "OMN"
+      ],
+      "view": "Asia",
+      "focus": [
+        57.336553,
+        22.120427
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "PAK",
+      "name": "Pakistan",
+      "sourceIds": [
+        "PAK"
+      ],
+      "view": "Asia",
+      "focus": [
+        68.545632,
+        29.328389
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "PAN",
+      "name": "Panama",
+      "sourceIds": [
+        "PAN"
+      ],
+      "view": "North America",
+      "focus": [
+        -80.352106,
+        8.72198
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "PER",
+      "name": "Peru",
+      "sourceIds": [
+        "PER"
+      ],
+      "view": "South America",
+      "focus": [
+        -72.90016,
+        -12.976679
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "PHL",
+      "name": "Philippines",
+      "sourceIds": [
+        "PHL"
+      ],
+      "view": "Asia",
+      "focus": [
+        122.465,
+        11.198
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "PLW",
+      "name": "Palau",
+      "sourceIds": [
+        "PLW"
+      ],
+      "view": "Oceania",
+      "focus": [
+        134.580157,
+        7.518252
+      ],
+      "marker": [
+        134.57924133620793,
+        7.507494163314107
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "PNG",
+      "name": "Papua New Guinea",
+      "sourceIds": [
+        "PNG"
+      ],
+      "view": "Oceania",
+      "focus": [
+        143.910216,
+        -5.695285
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "POL",
+      "name": "Poland",
+      "sourceIds": [
+        "POL"
+      ],
+      "view": "Europe",
+      "focus": [
+        19.490468,
+        51.990316
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "PRK",
+      "name": "North Korea",
+      "sourceIds": [
+        "PRK"
+      ],
+      "view": "Asia",
+      "focus": [
+        126.444516,
+        39.885252
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "PRT",
+      "name": "Portugal",
+      "sourceIds": [
+        "PRT"
+      ],
+      "view": "Europe",
+      "focus": [
+        -8.271754,
+        39.606675
+      ],
+      "marker": [
+        -16.959751345358598,
+        32.74536514049669
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "PRY",
+      "name": "Paraguay",
+      "sourceIds": [
+        "PRY"
+      ],
+      "view": "South America",
+      "focus": [
+        -60.146394,
+        -21.674509
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "PSE",
+      "name": "Palestine",
+      "sourceIds": [
+        "PSX"
+      ],
+      "view": "Asia",
+      "focus": [
+        35.291341,
+        32.047431
+      ],
+      "marker": [
+        34.37664022153041,
+        31.426755899148986
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "QAT",
+      "name": "Qatar",
+      "sourceIds": [
+        "QAT"
+      ],
+      "view": "Asia",
+      "focus": [
+        51.143509,
+        25.237383
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "ROU",
+      "name": "Romania",
+      "sourceIds": [
+        "ROU"
+      ],
+      "view": "Europe",
+      "focus": [
+        24.972624,
+        45.733237
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "RUS",
+      "name": "Russia",
+      "sourceIds": [
+        "RUS"
+      ],
+      "view": "Europe",
+      "focus": [
+        44.686469,
+        58.249357
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "RWA",
+      "name": "Rwanda",
+      "sourceIds": [
+        "RWA"
+      ],
+      "view": "Africa",
+      "focus": [
+        30.103894,
+        -1.897196
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "SAU",
+      "name": "Saudi Arabia",
+      "sourceIds": [
+        "SAU"
+      ],
+      "view": "Asia",
+      "focus": [
+        44.6996,
+        23.806908
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "SDN",
+      "name": "Sudan",
+      "sourceIds": [
+        "SDN"
+      ],
+      "view": "Africa",
+      "focus": [
+        29.260657,
+        16.330746
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "SEN",
+      "name": "Senegal",
+      "sourceIds": [
+        "SEN"
+      ],
+      "view": "Africa",
+      "focus": [
+        -14.778586,
+        15.138125
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "SGP",
+      "name": "Singapore",
+      "sourceIds": [
+        "SGP"
+      ],
+      "view": "Asia",
+      "focus": [
+        103.816925,
+        1.366587
+      ],
+      "marker": [
+        103.81481982900323,
+        1.3593639318135615
+      ],
+      "insetOffset": [
+        24,
+        24
+      ]
+    },
+    {
+      "countryId": "SLB",
+      "name": "Solomon Islands",
+      "sourceIds": [
+        "SLB"
+      ],
+      "view": "Oceania",
+      "focus": [
+        159.170468,
+        -8.029548
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "SLE",
+      "name": "Sierra Leone",
+      "sourceIds": [
+        "SLE"
+      ],
+      "view": "Africa",
+      "focus": [
+        -11.763677,
+        8.617449
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "SLV",
+      "name": "El Salvador",
+      "sourceIds": [
+        "SLV"
+      ],
+      "view": "North America",
+      "focus": [
+        -88.890124,
+        13.685371
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "SMR",
+      "name": "San Marino",
+      "sourceIds": [
+        "SMR"
+      ],
+      "view": "Europe",
+      "focus": [
+        12.441206,
+        43.933916
+      ],
+      "marker": [
+        12.458793865120413,
+        43.9409427686079
+      ],
+      "insetOffset": [
+        24,
+        -24
+      ]
+    },
+    {
+      "countryId": "SOM",
+      "name": "Somalia",
+      "sourceIds": [
+        "SOM"
+      ],
+      "view": "Africa",
+      "focus": [
+        45.19238,
+        3.568925
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "SRB",
+      "name": "Serbia",
+      "sourceIds": [
+        "SRB"
+      ],
+      "view": "Europe",
+      "focus": [
+        20.787989,
+        44.189919
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "SSD",
+      "name": "South Sudan",
+      "sourceIds": [
+        "SDS"
+      ],
+      "view": "Africa",
+      "focus": [
+        30.390151,
+        7.230477
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "STP",
+      "name": "São Tomé and Príncipe",
+      "sourceIds": [
+        "STP"
+      ],
+      "view": "Africa",
+      "focus": [
+        7.021,
+        0.9709
+      ],
+      "marker": [
+        6.617198520543866,
+        0.24680695230819083
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "SUR",
+      "name": "Suriname",
+      "sourceIds": [
+        "SUR"
+      ],
+      "view": "South America",
+      "focus": [
+        -55.91094,
+        4.143987
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "SVK",
+      "name": "Slovakia",
+      "sourceIds": [
+        "SVK"
+      ],
+      "view": "Europe",
+      "focus": [
+        19.049868,
+        48.734044
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "SVN",
+      "name": "Slovenia",
+      "sourceIds": [
+        "SVN"
+      ],
+      "view": "Europe",
+      "focus": [
+        14.915312,
+        46.06076
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "SWE",
+      "name": "Sweden",
+      "sourceIds": [
+        "SWE"
+      ],
+      "view": "Europe",
+      "focus": [
+        19.01705,
+        65.85918
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "SWZ",
+      "name": "Eswatini",
+      "sourceIds": [
+        "SWZ"
+      ],
+      "view": "Africa",
+      "focus": [
+        31.467264,
+        -26.533676
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "SYC",
+      "name": "Seychelles",
+      "sourceIds": [
+        "SYC"
+      ],
+      "view": "Africa",
+      "focus": [
+        55.480175,
+        -4.676659
+      ],
+      "marker": [
+        55.480175,
+        -4.676659
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ],
+      "markerSource": "Curated main-island anchor from Natural Earth countries LABEL_X/LABEL_Y; tiny-layer point falls on an outlying island"
+    },
+    {
+      "countryId": "SYR",
+      "name": "Syria",
+      "sourceIds": [
+        "SYR"
+      ],
+      "view": "Asia",
+      "focus": [
+        38.277783,
+        35.006636
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "TCD",
+      "name": "Chad",
+      "sourceIds": [
+        "TCD"
+      ],
+      "view": "Africa",
+      "focus": [
+        18.645041,
+        15.142959
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "TGO",
+      "name": "Togo",
+      "sourceIds": [
+        "TGO"
+      ],
+      "view": "Africa",
+      "focus": [
+        1.058113,
+        8.80722
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "THA",
+      "name": "Thailand",
+      "sourceIds": [
+        "THA"
+      ],
+      "view": "Asia",
+      "focus": [
+        101.073198,
+        15.45974
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "TJK",
+      "name": "Tajikistan",
+      "sourceIds": [
+        "TJK"
+      ],
+      "view": "Asia",
+      "focus": [
+        72.587276,
+        38.199835
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "TKM",
+      "name": "Turkmenistan",
+      "sourceIds": [
+        "TKM"
+      ],
+      "view": "Asia",
+      "focus": [
+        58.676647,
+        39.855246
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "TLS",
+      "name": "East Timor",
+      "sourceIds": [
+        "TLS"
+      ],
+      "view": "Asia",
+      "focus": [
+        125.854679,
+        -8.803705
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "TON",
+      "name": "Tonga",
+      "sourceIds": [
+        "TON"
+      ],
+      "view": "Oceania",
+      "focus": [
+        -175.163014,
+        -21.210026
+      ],
+      "marker": [
+        -175.23533295466754,
+        -21.158187998515473
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "TTO",
+      "name": "Trinidad and Tobago",
+      "sourceIds": [
+        "TTO"
+      ],
+      "view": "North America",
+      "focus": [
+        -60.9184,
+        10.9989
+      ],
+      "marker": [
+        -61.255188941565905,
+        10.43680324164859
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "TUN",
+      "name": "Tunisia",
+      "sourceIds": [
+        "TUN"
+      ],
+      "view": "Africa",
+      "focus": [
+        9.007881,
+        33.687263
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "TUR",
+      "name": "Türkiye",
+      "sourceIds": [
+        "TUR"
+      ],
+      "view": "Asia",
+      "focus": [
+        34.508268,
+        39.345388
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "TUV",
+      "name": "Tuvalu",
+      "sourceIds": [
+        "TUV"
+      ],
+      "view": "Oceania",
+      "focus": [
+        179.209587,
+        -8.513717
+      ],
+      "marker": [
+        179.20397422623353,
+        -8.49972371316585
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "TZA",
+      "name": "Tanzania",
+      "sourceIds": [
+        "TZA"
+      ],
+      "view": "Africa",
+      "focus": [
+        34.959183,
+        -6.051866
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "UGA",
+      "name": "Uganda",
+      "sourceIds": [
+        "UGA"
+      ],
+      "view": "Africa",
+      "focus": [
+        32.948555,
+        1.972589
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "UKR",
+      "name": "Ukraine",
+      "sourceIds": [
+        "UKR"
+      ],
+      "view": "Europe",
+      "focus": [
+        32.140865,
+        49.724739
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "URY",
+      "name": "Uruguay",
+      "sourceIds": [
+        "URY"
+      ],
+      "view": "South America",
+      "focus": [
+        -55.966942,
+        -32.961127
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "USA",
+      "name": "United States of America",
+      "sourceIds": [
+        "USA"
+      ],
+      "view": "North America",
+      "focus": [
+        -97.482602,
+        39.538479
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "UZB",
+      "name": "Uzbekistan",
+      "sourceIds": [
+        "UZB"
+      ],
+      "view": "Asia",
+      "focus": [
+        64.005429,
+        41.693603
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "VAT",
+      "name": "Vatican City",
+      "sourceIds": [
+        "VAT"
+      ],
+      "view": "Europe",
+      "focus": [
+        12.4534,
+        41.9029
+      ],
+      "marker": [
+        12.4534,
+        41.9029
+      ],
+      "insetOffset": [
+        24,
+        24
+      ]
+    },
+    {
+      "countryId": "VCT",
+      "name": "Saint Vincent and the Grenadines",
+      "sourceIds": [
+        "VCT"
+      ],
+      "view": "North America",
+      "focus": [
+        -61.3359,
+        13.0879
+      ],
+      "marker": [
+        -61.20171098493569,
+        13.231854152880999
+      ],
+      "insetOffset": [
+        -24,
+        -12
+      ]
+    },
+    {
+      "countryId": "VEN",
+      "name": "Venezuela",
+      "sourceIds": [
+        "VEN"
+      ],
+      "view": "South America",
+      "focus": [
+        -64.599381,
+        7.182476
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "VNM",
+      "name": "Vietnam",
+      "sourceIds": [
+        "VNM"
+      ],
+      "view": "Asia",
+      "focus": [
+        105.387292,
+        21.715416
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "VUT",
+      "name": "Vanuatu",
+      "sourceIds": [
+        "VUT"
+      ],
+      "view": "Oceania",
+      "focus": [
+        166.908762,
+        -15.37153
+      ],
+      "marker": [
+        166.9270664395989,
+        -15.367957152169708
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "WSM",
+      "name": "Samoa",
+      "sourceIds": [
+        "WSM"
+      ],
+      "view": "Oceania",
+      "focus": [
+        -172.438241,
+        -13.639139
+      ],
+      "marker": [
+        -172.41373026688336,
+        -13.637369985140253
+      ],
+      "insetOffset": [
+        18,
+        -18
+      ]
+    },
+    {
+      "countryId": "YEM",
+      "name": "Yemen",
+      "sourceIds": [
+        "YEM"
+      ],
+      "view": "Asia",
+      "focus": [
+        45.874383,
+        15.328226
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "ZAF",
+      "name": "South Africa",
+      "sourceIds": [
+        "ZAF"
+      ],
+      "view": "Africa",
+      "focus": [
+        23.665734,
+        -29.708776
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "ZMB",
+      "name": "Zambia",
+      "sourceIds": [
+        "ZMB"
+      ],
+      "view": "Africa",
+      "focus": [
+        26.395298,
+        -14.660804
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    },
+    {
+      "countryId": "ZWE",
+      "name": "Zimbabwe",
+      "sourceIds": [
+        "ZWE"
+      ],
+      "view": "Africa",
+      "focus": [
+        29.925444,
+        -18.91164
+      ],
+      "marker": null,
+      "insetOffset": [
+        0,
+        0
+      ]
+    }
+  ],
+  "backgroundSourceIds": [
+    "ABW",
+    "AIA",
+    "ALD",
+    "ASM",
+    "ATA",
+    "ATC",
+    "ATF",
+    "BLM",
+    "BMU",
+    "COK",
+    "CUW",
+    "CYM",
+    "CYN",
+    "FLK",
+    "FRO",
+    "GGY",
+    "GRL",
+    "GUM",
+    "HKG",
+    "HMD",
+    "IMN",
+    "IOA",
+    "IOT",
+    "JEY",
+    "KAS",
+    "KOS",
+    "MAC",
+    "MAF",
+    "MNP",
+    "MSR",
+    "NCL",
+    "NFK",
+    "NIU",
+    "PCN",
+    "PRI",
+    "PYF",
+    "SAH",
+    "SGS",
+    "SHN",
+    "SOL",
+    "SPM",
+    "SXM",
+    "TCA",
+    "TWN",
+    "VGB",
+    "VIR",
+    "WLF"
+  ]
+}

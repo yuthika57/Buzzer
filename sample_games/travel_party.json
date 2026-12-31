@@ -1,0 +1,111 @@
+{
+  "format": "buzzer/game",
+  "version": 1,
+  "game": {
+    "title": "Carry-On Only: A Travel Party",
+    "description": "An original party quiz by Ray Wang. Take an imaginary group trip through eight rounds of landmarks, travel words, map picks, and vacation preferences. All six question types appear. Knowledge rounds use accuracy scoring; the final two rounds award participation points for sharing your travel style.",
+    "max_players": 150
+  },
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "grading_type": "ACCURACY",
+      "prompt": "Your imaginary weekend starts in Paris. Which landmark belongs on the itinerary?",
+      "config": {
+        "options": ["Colosseum", "Golden Gate Bridge", "Eiffel Tower", "Great Wall of China"]
+      },
+      "answer_data": {
+        "answer_points": [0.0, 0.0, 1.0, 0.0]
+      },
+      "time_limit_seconds": 25,
+      "points_value": 1.0
+    },
+    {
+      "type": "true_false",
+      "grading_type": "ACCURACY",
+      "prompt": "A friend sends a postcard from Sydney and writes, 'Greetings from Australia's capital city!' Is that claim true?",
+      "config": {},
+      "answer_data": {
+        "answer_points": {"true": 0.0, "false": 1.0}
+      },
+      "time_limit_seconds": 25,
+      "points_value": 1.0
+    },
+    {
+      "type": "fill_in_the_blank",
+      "grading_type": "ACCURACY",
+      "prompt": "After flying across several time zones, your body thinks it is bedtime at noon. Complete the common two-word phrase: jet ____.",
+      "config": {
+        "maxLength": 20
+      },
+      "answer_data": {
+        "acceptedAnswers": ["lag", "jet lag", "jetlag"],
+        "answerPoints": [1.0, 1.0, 1.0],
+        "editDistance": 0
+      },
+      "time_limit_seconds": 30,
+      "points_value": 1.0
+    },
+    {
+      "type": "multi_select",
+      "grading_type": "ACCURACY",
+      "prompt": "The group wants a boat ride. Which options normally carry travelers across water? Select all that apply. Each correct choice earns 1 point; each incorrect choice subtracts 1 point, with a minimum total of 0.",
+      "config": {
+        "options": ["Ferry", "Subway train", "Cruise ship", "Sailboat", "Hot-air balloon"]
+      },
+      "answer_data": {
+        "answer_points": [1.0, -1.0, 1.0, 1.0, -1.0]
+      },
+      "time_limit_seconds": 35,
+      "points_value": 3.0
+    },
+    {
+      "type": "ranking",
+      "grading_type": "ACCURACY",
+      "prompt": "Your trip photos have these dates, all in the same year. Arrange the dates from earliest at the top to latest at the bottom.",
+      "config": {
+        "items": ["October 5", "March 20", "December 1", "July 14"]
+      },
+      "answer_data": {
+        "correctOrder": [1, 3, 0, 2]
+      },
+      "time_limit_seconds": 40,
+      "points_value": 2.0
+    },
+    {
+      "type": "map_selection",
+      "grading_type": "ACCURACY",
+      "prompt": "Next stop: Rome for a pretend pasta night! Select Italy on the world map, then submit your choice.",
+      "config": {
+        "mapVersion": "world-v1"
+      },
+      "answer_data": {
+        "correctCountryId": "ITA"
+      },
+      "time_limit_seconds": 45,
+      "points_value": 1.0
+    },
+    {
+      "type": "multiple_choice",
+      "grading_type": "COMPLETENESS",
+      "prompt": "The group has one free afternoon. Which plan gets your vote? Any choice earns full participation credit.",
+      "config": {
+        "options": ["Try a local snack", "Wander through a museum", "Relax by the water", "Explore a neighborhood on foot"]
+      },
+      "answer_data": {},
+      "time_limit_seconds": 25,
+      "points_value": 1.0
+    },
+    {
+      "type": "ranking",
+      "grading_type": "COMPLETENESS",
+      "prompt": "Build your dream getaway: rank every activity from most appealing at the top to least appealing at the bottom. Submit a complete ranking to earn full participation credit; there is no wrong order.",
+      "config": {
+        "items": ["Beach picnic", "Food market", "Mountain walk", "Museum visit"]
+      },
+      "answer_data": {},
+      "time_limit_seconds": 45,
+      "points_value": 1.0
+    }
+  ]
+}

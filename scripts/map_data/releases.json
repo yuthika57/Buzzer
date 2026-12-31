@@ -1,0 +1,11 @@
+{
+  "world-v1": {
+    "backend/app/data/maps/world-v1/catalog.json": "93b3a41fb269cd618e371c056d8427e15953a79b3f918d254242d43b773a851d",
+    "frontend/host/src/data/maps/world-v1/catalog.json": "93b3a41fb269cd618e371c056d8427e15953a79b3f918d254242d43b773a851d",
+    "frontend/player/src/data/maps/world-v1/catalog.json": "93b3a41fb269cd618e371c056d8427e15953a79b3f918d254242d43b773a851d",
+    "frontend/player/src/data/maps/world-v1/countries.geojson.json": "884f7b62dddb2f8845dfd8555b3f07f447229acb4bdca220969d871d34848d02",
+    "scripts/map_data/sources/ne_50m_admin_0_countries.zip": "5fed433373581fa648920435f937d95f2d3c0200e067409c6478dcdf1b853139",
+    "scripts/map_data/sources/ne_50m_admin_0_tiny_countries.zip": "e6b63e61220a65a78dfddd67cdec3aadd1e335e904de12c98442e693e62ce9d2",
+    "scripts/map_data/world-v1.json": "a041486b9d78833ed173a41ec871f29f9fcf1ac1c493c978c777f2c28b3c02b9"
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "format": "buzzer/game",
+  "version": 1,
+  "game": {
+    "title": "Greek Mythology: Gods, Heroes, and Monsters",
+    "description": "An introductory review of the major gods, heroes, and creatures of Greek mythology. The warm-up and reflection questions have no wrong answer.",
+    "max_players": 150
+  },
+  "questions": [
+    {
+      "type": "multi_select",
+      "grading_type": "COMPLETENESS",
+      "prompt": "Warm-up: Where have you come across Greek mythology before? Select all that apply.",
+      "config": { "options": ["School classes", "Books or novels", "Films or TV series", "Video games", "Museums"] },
+      "answer_data": {},
+      "time_limit_seconds": 20,
+      "points_value": 1.0
+    },
+    {
+      "type": "multiple_choice",
+      "grading_type": "ACCURACY",
+      "prompt": "Who was the king of the Greek gods and ruler of Mount Olympus?",
+      "config": { "options": ["Hades", "Zeus", "Poseidon", "Apollo"] },
+      "answer_data": { "answer_points": [0.0, 1.0, 0.0, 0.0] },
+      "time_limit_seconds": 20,
+      "points_value": 1.0
+    },
+    {
+      "type": "fill_in_the_blank",
+      "grading_type": "ACCURACY",
+      "prompt": "The Greek gods were said to live on Mount ______.",
+      "config": {},
+      "answer_data": { "acceptedAnswers": ["Olympus"], "answerPoints": [1.0], "editDistance": 1 },
+      "time_limit_seconds": 20,
+      "points_value": 1.0
+    },
+    {
+      "type": "multiple_choice",
+      "grading_type": "ACCURACY",
+      "prompt": "Which god ruled the seas and carried a trident?",
+      "config": { "options": ["Ares", "Hermes", "Poseidon", "Dionysus"] },
+      "answer_data": { "answer_points": [0.0, 0.0, 1.0, 0.0] },
+      "time_limit_seconds": 20,
+      "points_value": 1.0
+    },
+    {
+      "type": "true_false",
+      "grading_type": "ACCURACY",
+      "prompt": "Hades was the ruler of the underworld.",
+      "config": {},
+      "answer_data": { "answer_points": { "true": 1.0, "false": 0.0 } },
+      "time_limit_seconds": 15,
+      "points_value": 1.0
+    },
+    {
+      "type": "multiple_choice",
+      "grading_type": "ACCURACY",
+      "prompt": "Which goddess of wisdom was the patron of the city of Athens?",
+      "config": { "options": ["Athena", "Aphrodite", "Hera", "Artemis"] },
+      "answer_data": { "answer_points": [1.0, 0.0, 0.0, 0.0] },
+      "time_limit_seconds": 20,
+      "points_value": 1.0
+    },
+    {
+      "type": "map_selection",
+      "grading_type": "ACCURACY",
+      "prompt": "Pilgrims traveled to Delphi to ask Apollo's oracle about the future. Select the modern country where Delphi is.",
+      "config": { "mapVersion": "world-v1" },
+      "answer_data": { "correctCountryId": "GRC" },
+      "time_limit_seconds": 45,
+      "points_value": 1.0
+    },
+    {
+      "type": "ranking",
+      "grading_type": "ACCURACY",
+      "prompt": "In Hesiod's Theogony, put these in the order they came into being, from first (top) to last (bottom).",
+      "config": { "items": ["Chaos", "Gaia", "Uranus", "Cronus", "Zeus"] },
+      "answer_data": { "correctOrder": [0, 1, 2, 3, 4] },
+      "time_limit_seconds": 45,
+      "points_value": 2.0
+    },
+    {
+      "type": "multi_select",
+      "grading_type": "ACCURACY",
+      "prompt": "Which of these were Olympian gods? Select all that apply.",
+      "config": { "options": ["Zeus", "Athena", "Apollo", "Perseus", "Medusa"] },
+      "answer_data": { "answer_points": [1.0, 1.0, 1.0, -1.0, -1.0] },
+      "time_limit_seconds": 30,
+      "points_value": 3.0
+    },
+    {
+      "type": "fill_in_the_blank",
+      "grading_type": "ACCURACY",
+      "prompt": "Which messenger god wore winged sandals?",
+      "config": {},
+      "answer_data": { "acceptedAnswers": ["Hermes"], "answerPoints": [1.0], "editDistance": 1 },
+      "time_limit_seconds": 20,
+      "points_value": 1.0
+    },
+    {
+      "type": "multiple_choice",
+      "grading_type": "ACCURACY",
+      "prompt": "Which hero is famous for completing twelve labors?",
+      "config": { "options": ["Perseus", "Achilles", "Heracles (Hercules)", "Theseus"] },
+      "answer_data": { "answer_points": [0.0, 0.0, 1.0, 0.0] },
+      "time_limit_seconds": 20,
+      "points_value": 1.0
+    },
+    {
+      "type": "true_false",
+      "grading_type": "ACCURACY",
+      "prompt": "Anyone who looked directly at Medusa was turned to gold.",
+      "config": {},
+      "answer_data": { "answer_points": { "true": 0.0, "false": 1.0 } },
+      "time_limit_seconds": 15,
+      "points_value": 1.0
+    },
+    {
+      "type": "multiple_choice",
+      "grading_type": "ACCURACY",
+      "prompt": "Theseus entered the Labyrinth on Crete to slay which creature?",
+      "config": { "options": ["The Hydra", "The Minotaur", "The Cyclops", "Cerberus"] },
+      "answer_data": { "answer_points": [0.0, 1.0, 0.0, 0.0] },
+      "time_limit_seconds": 20,
+      "points_value": 1.0
+    },
+    {
+      "type": "map_selection",
+      "grading_type": "ACCURACY",
+      "prompt": "The ruins of Troy, the city besieged in the Trojan War, were found near the Dardanelles. Select the modern country where Troy is.",
+      "config": { "mapVersion": "world-v1" },
+      "answer_data": { "correctCountryId": "TUR" },
+      "time_limit_seconds": 45,
+      "points_value": 1.0
+    },
+    {
+      "type": "true_false",
+      "grading_type": "ACCURACY",
+      "prompt": "According to legend, the hero Achilles could only be wounded in his heel.",
+      "config": {},
+      "answer_data": { "answer_points": { "true": 1.0, "false": 0.0 } },
+      "time_limit_seconds": 15,
+      "points_value": 1.0
+    },
+    {
+      "type": "fill_in_the_blank",
+      "grading_type": "ACCURACY",
+      "prompt": "When Pandora opened the jar (often called a box), the evils of the world escaped. What was the one thing left inside?",
+      "config": {},
+      "answer_data": { "acceptedAnswers": ["Hope"], "answerPoints": [1.0], "editDistance": 0 },
+      "time_limit_seconds": 25,
+      "points_value": 1.0
+    },
+    {
+      "type": "true_false",
+      "grading_type": "COMPLETENESS",
+      "prompt": "Reflection: I have read a book or watched a show based on Greek mythology.",
+      "config": {},
+      "answer_data": {},
+      "time_limit_seconds": 15,
+      "points_value": 1.0
+    },
+    {
+      "type": "fill_in_the_blank",
+      "grading_type": "COMPLETENESS",
+      "prompt": "Reflection: Which Greek god or hero would you most like to learn more about?",
+      "config": {},
+      "answer_data": {},
+      "time_limit_seconds": 25,
+      "points_value": 1.0
+    },
+    {
+      "type": "ranking",
+      "grading_type": "COMPLETENESS",
+      "prompt": "Reflection: Rank these heroes from the one you would most like to read about (top) to least (bottom).",
+      "config": { "items": ["Heracles", "Perseus", "Theseus", "Odysseus"] },
+      "answer_data": {},
+      "time_limit_seconds": 45,
+      "points_value": 1.0
+    },
+    {
+      "type": "multiple_choice",
+      "grading_type": "COMPLETENESS",
+      "prompt": "Reflection: Which kind of myth interests you most?",
+      "config": { "options": ["Stories of the gods", "Heroes and their quests", "Monsters and creatures", "How the world began"] },
+      "answer_data": {},
+      "time_limit_seconds": 20,
+      "points_value": 1.0
+    }
+  ]
+}

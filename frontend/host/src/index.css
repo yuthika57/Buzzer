@@ -1,0 +1,153 @@
+@import '../../shared/media.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Theme tokens.
+ * :root holds the light values. The OS preference picks dark on first visit, with no JS;
+ * an explicit choice from the theme toggle sets data-theme on <html> and wins over the OS.
+ * The two dark blocks must stay identical. Keep this whole block identical in host, player
+ * and admin.
+ */
+:root {
+  color-scheme: light;
+  --canvas: #f6f3ff;
+  --surface: #ffffff;
+  --surface-muted: #eeeaf8;
+  --ink: #211b35;
+  --ink-muted: #6e6681;
+  --fixed-ink: #211b35;
+  --edge: #2c2440;
+  --divider: #d9d3ea;
+  --shadow: #2c2440;
+  --brand: #7547e8;
+  --brand-strong: #5e31cf;
+  --brand-soft: #e6dcff;
+  --brand-on: #ffffff;
+  --success: #1f6e43;
+  --success-soft: #d9f5e4;
+  --success-on: #ffffff;
+  --warning: #8a5b00;
+  --warning-soft: #fff0bf;
+  --danger: #b42318;
+  --danger-strong: #8f1c12;
+  --danger-soft: #fde4e1;
+  --danger-on: #ffffff;
+  --accent-cyan: #54dce6;
+  --accent-lime: #b7e85c;
+  --accent-yellow: #ffd85a;
+  --accent-cyan-soft: #d8f9fb;
+  --accent-lime-soft: #eafbc8;
+  --option-1: #ff77a9;
+  --option-2: #54dce6;
+  --option-3: #ffd85a;
+  --option-4: #b7e85c;
+  --option-5: #c4b0ff;
+  --option-6: #ffad66;
+  --option-7: #8ec5ff;
+  --option-8: #7fe0b8;
+  --qr-surface: #ffffff;
+  --scrim: rgba(33, 27, 53, 0.55);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --canvas: #171321;
+    --surface: #231d31;
+    --surface-muted: #342c45;
+    --ink: #fbf8ff;
+    --ink-muted: #bcb3cc;
+    --fixed-ink: #211b35;
+    --edge: #eee8ff;
+    --divider: #3f3653;
+    --shadow: #a784ff;
+    --brand: #6d3fe0;
+    --brand-strong: #5a2fc7;
+    --brand-soft: #463474;
+    --brand-on: #ffffff;
+    --success: #78daa1;
+    --success-soft: #1f4731;
+    --success-on: #211b35;
+    --warning: #ffd56b;
+    --warning-soft: #4f3f18;
+    --danger: #ff8a7a;
+    --danger-strong: #ff6b57;
+    --danger-soft: #5a2420;
+    --danger-on: #211b35;
+    --accent-cyan: #4ccad3;
+    --accent-lime: #a4d64d;
+    --accent-yellow: #f0c948;
+    --accent-cyan-soft: #16474d;
+    --accent-lime-soft: #34471d;
+    --option-1: #ff77a9;
+    --option-2: #54dce6;
+    --option-3: #ffd85a;
+    --option-4: #b7e85c;
+    --option-5: #c4b0ff;
+    --option-6: #ffad66;
+    --option-7: #8ec5ff;
+    --option-8: #7fe0b8;
+    --qr-surface: #ffffff;
+    --scrim: rgba(0, 0, 0, 0.7);
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --canvas: #171321;
+  --surface: #231d31;
+  --surface-muted: #342c45;
+  --ink: #fbf8ff;
+  --ink-muted: #bcb3cc;
+  --fixed-ink: #211b35;
+  --edge: #eee8ff;
+  --divider: #3f3653;
+  --shadow: #a784ff;
+  --brand: #6d3fe0;
+  --brand-strong: #5a2fc7;
+  --brand-soft: #463474;
+  --brand-on: #ffffff;
+  --success: #78daa1;
+  --success-soft: #1f4731;
+  --success-on: #211b35;
+  --warning: #ffd56b;
+  --warning-soft: #4f3f18;
+  --danger: #ff8a7a;
+  --danger-strong: #ff6b57;
+  --danger-soft: #5a2420;
+  --danger-on: #211b35;
+  --accent-cyan: #4ccad3;
+  --accent-lime: #a4d64d;
+  --accent-yellow: #f0c948;
+  --accent-cyan-soft: #16474d;
+  --accent-lime-soft: #34471d;
+  --option-1: #ff77a9;
+  --option-2: #54dce6;
+  --option-3: #ffd85a;
+  --option-4: #b7e85c;
+  --option-5: #c4b0ff;
+  --option-6: #ffad66;
+  --option-7: #8ec5ff;
+  --option-8: #7fe0b8;
+  --qr-surface: #ffffff;
+  --scrim: rgba(0, 0, 0, 0.7);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+}
+
+/* Cover inline/native controls as well as the shared UI components. */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}

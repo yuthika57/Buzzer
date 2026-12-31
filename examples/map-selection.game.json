@@ -1,0 +1,10 @@
+{
+  "format": "buzzer/game",
+  "version": 1,
+  "game": {"title": "World map selection", "description": "Three examples: accuracy, a tiny target and participation."},
+  "questions": [
+    {"type": "map_selection", "grading_type": "ACCURACY", "prompt": "Select the country whose capital is Tokyo.", "config": {"mapVersion": "world-v1"}, "answer_data": {"correctCountryId": "JPN"}, "time_limit_seconds": 45, "points_value": 10},
+    {"type": "map_selection", "grading_type": "ACCURACY", "prompt": "Select Vatican City. Use the Europe view, zoom and the small-country markers.", "config": {"mapVersion": "world-v1"}, "answer_data": {"correctCountryId": "VAT"}, "time_limit_seconds": 60, "points_value": 10},
+    {"type": "map_selection", "grading_type": "COMPLETENESS", "prompt": "Select one country you would like to learn more about.", "config": {"mapVersion": "world-v1"}, "answer_data": {}, "time_limit_seconds": 45, "points_value": 1}
+  ]
+}

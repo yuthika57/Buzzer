@@ -1,0 +1,110 @@
+.map-control {
+  /* Geography has its own palette; chrome and the clue band use app tokens. */
+  --map-ocean: #e0f2fe;
+  --map-land: #94a3b8;
+  --map-background: var(--surface-muted);
+  --map-border: #334155;
+  --map-selection: #f59e0b;
+  --map-correct: #10b981;
+  --map-outline: #172033;
+  --map-crosshair: #f43f5e;
+  --map-clue-background: var(--surface-muted);
+  --map-clue-text: var(--ink);
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
+  color: var(--ink);
+}
+.map-clue-description {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .map-control {
+    --map-ocean: #10243b;
+    --map-land: #9db6ca;
+    --map-border: #18394f;
+    --map-selection: #fbbf24;
+    --map-correct: #34d399;
+  }
+}
+:root[data-theme="dark"] .map-control {
+  --map-ocean: #10243b;
+  --map-land: #9db6ca;
+  --map-border: #18394f;
+  --map-selection: #fbbf24;
+  --map-correct: #34d399;
+}
+.map-control canvas {
+  display: block;
+  cursor: grab;
+  border: 2px solid var(--edge);
+  border-radius: 16px;
+  box-shadow: 3px 3px 0 var(--shadow);
+}
+.map-control :is(canvas, button, select, summary):focus-visible,
+.map-action:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.map-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0;
+}
+.map-control select,
+.map-control button,
+.map-action {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 2px solid var(--edge);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--ink);
+}
+.map-control button,
+.map-action {
+  font-weight: 800;
+  box-shadow: 2px 2px 0 var(--shadow);
+}
+.map-action {
+  background: var(--brand);
+  color: var(--brand-on);
+}
+.map-control button:enabled:hover {
+  background: var(--surface-muted);
+}
+.map-action:enabled:hover {
+  background: var(--brand-strong);
+}
+.map-control button:enabled:active,
+.map-action:enabled:active {
+  transform: translate(2px, 2px);
+  box-shadow: none;
+}
+.map-control button:disabled,
+.map-action:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.map-control p {
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+.map-control canvas:active {
+  cursor: grabbing;
+}
+.map-control summary {
+  cursor: pointer;
+}
+.map-control [role="alert"] {
+  color: var(--danger);
+}

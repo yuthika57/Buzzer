@@ -1,0 +1,49 @@
+name: buzzer-browser-tests
+
+services:
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: browser-root-local
+      MYSQL_DATABASE: buzzer
+      MYSQL_USER: app_user
+      MYSQL_PASSWORD: browser-local
+    tmpfs:
+      - /var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 2s
+      timeout: 5s
+      retries: 60
+  redis:
+    image: redis:7-alpine
+  backend:
+    image: ${BROWSER_BACKEND_IMAGE:-buzzer-browser-backend:local}
+    build: ../../backend
+    environment:
+      APP_ENV: development
+      DATABASE_URL: mysql+asyncmy://app_user:browser-local@mysql:3306/buzzer
+      REDIS_URL: redis://redis:6379/0
+      ADMIN_USERNAME: admin
+      ADMIN_PASSWORD: browser-admin-local
+      CORS_ORIGINS: http://127.0.0.1:18081,http://localhost:18081
+      FRONTEND_URL: http://127.0.0.1:18081
+    volumes:
+      - ../../backend:/app
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    command: sh -c 'alembic upgrade head && exec uvicorn app.main:asgi_app --host 0.0.0.0 --port 8000'
+  nginx:
+    image: nginx:1.25-alpine
+    ports:
+      - "127.0.0.1:18081:80"
+    volumes:
+      - ../../nginx/nginx.dev.conf:/etc/nginx/nginx.conf:ro
+      - ../../frontend/host/dist:/usr/share/nginx/html/host:ro
+      - ../../frontend/player/dist:/usr/share/nginx/html/player:ro
+      - ../../frontend/admin/dist:/usr/share/nginx/html/admin:ro
+    depends_on:
+      - backend

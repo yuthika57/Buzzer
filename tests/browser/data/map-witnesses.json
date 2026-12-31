@@ -1,0 +1,2259 @@
+{
+  "source": "https://naciscdn.org/naturalearth/50m/cultural/ne_50m_populated_places.zip",
+  "version": "5.1.2",
+  "sha256": "9022c3be867be79c44bd6fc6ff4dcc210e85ffee13b033bf4d1d87d83c9ee6b4",
+  "countries": [
+    {
+      "countryId": "AFG",
+      "place": "Kabul",
+      "point": [
+        69.181314,
+        34.518636
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "AGO",
+      "place": "Huambo",
+      "point": [
+        15.758064,
+        -12.74804
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "ALB",
+      "place": "Tirana",
+      "point": [
+        19.818883,
+        41.327541
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "AND",
+      "place": "Andorra",
+      "point": [
+        1.516486,
+        42.500001
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry",
+      "zoom": 16
+    },
+    {
+      "countryId": "ARE",
+      "place": "Abu Dhabi",
+      "point": [
+        54.366593,
+        24.466684
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "ARG",
+      "place": "C\u00f3rdoba",
+      "point": [
+        -64.18424,
+        -31.398012
+      ],
+      "view": "South America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "ARM",
+      "place": "Yerevan",
+      "point": [
+        44.511606,
+        40.183097
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "ATG",
+      "place": "Saint John's",
+      "point": [
+        -61.850034,
+        17.118037
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry",
+      "zoom": 32
+    },
+    {
+      "countryId": "AUS",
+      "place": "Melbourne",
+      "point": [
+        144.97307,
+        -37.818086
+      ],
+      "view": "Oceania",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "AUT",
+      "place": "Vienna",
+      "point": [
+        16.364693,
+        48.201961
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "AZE",
+      "place": "Baku",
+      "point": [
+        49.860271,
+        40.397218
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "BDI",
+      "place": "Bujumbura",
+      "point": [
+        29.360006,
+        -3.376087
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "BEL",
+      "place": "Brussels",
+      "point": [
+        4.331371,
+        50.835263
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "BEN",
+      "place": "Cotonou",
+      "point": [
+        2.518045,
+        6.401954
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "BFA",
+      "place": "Ouagadougou",
+      "point": [
+        -1.52667,
+        12.372262
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "BGD",
+      "place": "Dhaka",
+      "point": [
+        90.406634,
+        23.725006
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "BGR",
+      "place": "Sofia",
+      "point": [
+        23.314708,
+        42.685295
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "BHR",
+      "place": "Manama",
+      "point": [
+        50.54,
+        26.18
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; 2026-10-03: inland offset from the retained place coordinate for polygon-only selection on the generalized 1:50m shoreline/boundary",
+      "referencePoint": [
+        50.583052,
+        26.236136
+      ],
+      "zoom": 32
+    },
+    {
+      "countryId": "BHS",
+      "place": "Freeport",
+      "point": [
+        -78.700013,
+        26.533276
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "BIH",
+      "place": "Sarajevo",
+      "point": [
+        18.383002,
+        43.850022
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "BLR",
+      "place": "Minsk",
+      "point": [
+        27.564681,
+        53.901923
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "BLZ",
+      "place": "Belmopan",
+      "point": [
+        -88.767073,
+        17.252034
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "BOL",
+      "place": "Santa Cruz",
+      "point": [
+        -63.227942,
+        -17.751972
+      ],
+      "view": "South America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "BRA",
+      "place": "S\u00e3o Paulo",
+      "point": [
+        -46.626966,
+        -23.556734
+      ],
+      "view": "South America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "BRB",
+      "place": "Bridgetown",
+      "point": [
+        -59.59,
+        13.13
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; 2026-10-03: inland offset from the retained place coordinate for polygon-only selection on the generalized 1:50m shoreline/boundary",
+      "referencePoint": [
+        -59.616527,
+        13.102003
+      ],
+      "zoom": 32
+    },
+    {
+      "countryId": "BRN",
+      "place": "Bandar Seri Begawan",
+      "point": [
+        114.933284,
+        4.883331
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry",
+      "zoom": 16
+    },
+    {
+      "countryId": "BTN",
+      "place": "Thimphu",
+      "point": [
+        89.639014,
+        27.472986
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "BWA",
+      "place": "Gaborone",
+      "point": [
+        25.911948,
+        -24.646314
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "CAF",
+      "place": "Bambari",
+      "point": [
+        20.667203,
+        5.76196
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "CAN",
+      "place": "Toronto",
+      "point": [
+        -79.421967,
+        43.701926
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "CHE",
+      "place": "Z\u00fcrich",
+      "point": [
+        8.548064,
+        47.381934
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "CHL",
+      "place": "Santiago",
+      "point": [
+        -70.668987,
+        -33.448068
+      ],
+      "view": "South America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "CHN",
+      "place": "Shanghai",
+      "point": [
+        121.434559,
+        31.218398
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "CIV",
+      "place": "Bouak\u00e9",
+      "point": [
+        -5.030014,
+        7.689982
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "CMR",
+      "place": "Yaound\u00e9",
+      "point": [
+        11.514705,
+        3.868647
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "COD",
+      "place": "Lubumbashi",
+      "point": [
+        27.478072,
+        -11.678079
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "COG",
+      "place": "Kayes",
+      "point": [
+        13.280006,
+        -4.180018
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "COL",
+      "place": "Bogota",
+      "point": [
+        -74.08529,
+        4.598369
+      ],
+      "view": "South America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "COM",
+      "place": "Moroni",
+      "point": [
+        43.240244,
+        -11.704158
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry",
+      "zoom": 32
+    },
+    {
+      "countryId": "CPV",
+      "place": "Inland from Praia",
+      "point": [
+        -23.516689,
+        14.996698
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; manually reviewed inland offset from the independent coastal point (generalized 1:50m coast)",
+      "referencePoint": [
+        -23.516689,
+        14.916698
+      ]
+    },
+    {
+      "countryId": "CRI",
+      "place": "San Jos\u00e9",
+      "point": [
+        -84.085997,
+        9.936958
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "CUB",
+      "place": "Santiago de Cuba",
+      "point": [
+        -75.821326,
+        20.025017
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "CYP",
+      "place": "Inland from Nicosia",
+      "point": [
+        33.366635,
+        35.066677
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; manually reviewed inland offset from the independent coastal point (generalized 1:50m coast)",
+      "referencePoint": [
+        33.366635,
+        35.166677
+      ]
+    },
+    {
+      "countryId": "CZE",
+      "place": "Prague",
+      "point": [
+        14.464034,
+        50.085283
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "DEU",
+      "place": "Berlin",
+      "point": [
+        13.399603,
+        52.523765
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "DJI",
+      "place": "Inland from Djibouti",
+      "point": [
+        42.748002,
+        11.395015
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; manually reviewed inland offset from the independent coastal point (generalized 1:50m coast)",
+      "referencePoint": [
+        43.148002,
+        11.595015
+      ]
+    },
+    {
+      "countryId": "DMA",
+      "place": "Roseau",
+      "point": [
+        -61.387013,
+        15.301016
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry",
+      "zoom": 64
+    },
+    {
+      "countryId": "DNK",
+      "place": "K\u00f8benhavn",
+      "point": [
+        12.56154,
+        55.68051
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "DOM",
+      "place": "Santo Domingo",
+      "point": [
+        -69.902031,
+        18.472019
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "DZA",
+      "place": "Oran",
+      "point": [
+        -0.621919,
+        35.711948
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "ECU",
+      "place": "Quito",
+      "point": [
+        -78.501997,
+        -0.213042
+      ],
+      "view": "South America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "EGY",
+      "place": "Cairo",
+      "point": [
+        31.248022,
+        30.051906
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "ERI",
+      "place": "Asmara",
+      "point": [
+        38.933324,
+        15.333339
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "ESP",
+      "place": "Madrid",
+      "point": [
+        -3.685298,
+        40.401972
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "EST",
+      "place": "Tallinn",
+      "point": [
+        24.728041,
+        59.433877
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "ETH",
+      "place": "Addis Ababa",
+      "point": [
+        38.698059,
+        9.035256
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "FIN",
+      "place": "Tampere",
+      "point": [
+        23.750013,
+        61.500005
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "FJI",
+      "place": "Inland from Suva",
+      "point": [
+        178.441707,
+        -18.053016000000003
+      ],
+      "view": "Oceania",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; manually reviewed inland offset from the independent coastal point (generalized 1:50m coast)",
+      "referencePoint": [
+        178.441707,
+        -18.133016
+      ]
+    },
+    {
+      "countryId": "FRA",
+      "place": "Paris",
+      "point": [
+        2.33139,
+        48.868639
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "FSM",
+      "place": "Palikir",
+      "point": [
+        158.149974,
+        6.916644
+      ],
+      "view": "Oceania",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry",
+      "zoom": 128
+    },
+    {
+      "countryId": "GAB",
+      "place": "Franceville",
+      "point": [
+        13.583295,
+        -1.6333
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "GBR",
+      "place": "London",
+      "point": [
+        -0.118668,
+        51.501941
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "GEO",
+      "place": "Tbilisi",
+      "point": [
+        44.78885,
+        41.726956
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "GHA",
+      "place": "Accra",
+      "point": [
+        -0.218662,
+        5.551981
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "GIN",
+      "place": "Nz\u00e9r\u00e9kor\u00e9",
+      "point": [
+        -8.829988,
+        7.760003
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "GMB",
+      "place": "Inland from Banjul",
+      "point": [
+        -16.441702000000003,
+        13.453877
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; manually reviewed inland offset from the independent coastal point (generalized 1:50m coast)",
+      "referencePoint": [
+        -16.591702,
+        13.453877
+      ]
+    },
+    {
+      "countryId": "GNB",
+      "place": "Bissau",
+      "point": [
+        -15.598361,
+        11.865024
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "GNQ",
+      "place": "Malabo",
+      "point": [
+        8.783278,
+        3.750015
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "GRC",
+      "place": "Athens",
+      "point": [
+        23.731375,
+        37.985272
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "GRD",
+      "place": "Saint George's",
+      "point": [
+        -61.741643,
+        12.052633
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry",
+      "zoom": 64
+    },
+    {
+      "countryId": "GTM",
+      "place": "Guatemala City",
+      "point": [
+        -90.528911,
+        14.623081
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "GUY",
+      "place": "Georgetown",
+      "point": [
+        -58.167029,
+        6.801974
+      ],
+      "view": "South America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "HND",
+      "place": "Tegucigalpa",
+      "point": [
+        -87.219475,
+        14.103991
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "HRV",
+      "place": "Zagreb",
+      "point": [
+        15.999995,
+        45.800007
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "HTI",
+      "place": "Port-au-Prince",
+      "point": [
+        -72.33798,
+        18.542971
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "HUN",
+      "place": "Budapest",
+      "point": [
+        19.081375,
+        47.501952
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "IDN",
+      "place": "Jakarta",
+      "point": [
+        106.827492,
+        -6.172472
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "IND",
+      "place": "Delhi",
+      "point": [
+        77.228058,
+        28.671939
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "IRL",
+      "place": "Dublin",
+      "point": [
+        -6.250852,
+        53.335007
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "IRN",
+      "place": "Tehran",
+      "point": [
+        51.422398,
+        35.673889
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "IRQ",
+      "place": "Baghdad",
+      "point": [
+        44.391923,
+        33.340594
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "ISL",
+      "place": "Inland from Reykjav\u00edk",
+      "point": [
+        -20.450015,
+        64.650024
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; manually reviewed inland offset from the independent coastal point (generalized 1:50m coast)",
+      "referencePoint": [
+        -21.950015,
+        64.150024
+      ]
+    },
+    {
+      "countryId": "ISR",
+      "place": "Tel Aviv",
+      "point": [
+        34.768066,
+        32.081937
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "ITA",
+      "place": "Milan",
+      "point": [
+        9.203063,
+        45.471921
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "JAM",
+      "place": "Kingston",
+      "point": [
+        -76.767434,
+        17.977077
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "JOR",
+      "place": "Amman",
+      "point": [
+        35.931354,
+        31.951971
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "JPN",
+      "place": "Tokyo",
+      "point": [
+        139.749462,
+        35.686963
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "KAZ",
+      "place": "Almaty",
+      "point": [
+        76.91309,
+        43.326936
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "KEN",
+      "place": "Nairobi",
+      "point": [
+        36.814711,
+        -1.281401
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "KGZ",
+      "place": "Bishkek",
+      "point": [
+        74.583258,
+        42.875025
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "KHM",
+      "place": "Phnom Penh",
+      "point": [
+        104.914689,
+        11.551976
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "KIR",
+      "place": "Tarawa",
+      "point": [
+        173.08,
+        1.36
+      ],
+      "view": "Oceania",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; 2026-10-03: inland offset from the retained place coordinate for polygon-only selection on the generalized 1:50m shoreline/boundary",
+      "referencePoint": [
+        173.017571,
+        1.338188
+      ],
+      "zoom": 512
+    },
+    {
+      "countryId": "KNA",
+      "place": "Basseterre",
+      "point": [
+        -62.717009,
+        17.302031
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry",
+      "zoom": 64
+    },
+    {
+      "countryId": "KOR",
+      "place": "Seoul",
+      "point": [
+        126.997785,
+        37.568295
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "KWT",
+      "place": "Kuwait City",
+      "point": [
+        47.976355,
+        29.371664
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "LAO",
+      "place": "Vientiane",
+      "point": [
+        102.59998,
+        17.966693
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "LBN",
+      "place": "Beirut",
+      "point": [
+        35.56,
+        33.9
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; 2026-10-03: inland offset from the retained place coordinate for polygon-only selection on the generalized 1:50m shoreline/boundary",
+      "referencePoint": [
+        35.507762,
+        33.873921
+      ],
+      "zoom": 16
+    },
+    {
+      "countryId": "LBR",
+      "place": "Inland from Monrovia",
+      "point": [
+        -10.67966,
+        6.394582
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; manually reviewed inland offset from the independent coastal point (generalized 1:50m coast)",
+      "referencePoint": [
+        -10.79966,
+        6.314582
+      ]
+    },
+    {
+      "countryId": "LBY",
+      "place": "Sabha",
+      "point": [
+        14.43332,
+        27.033271
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "LCA",
+      "place": "Castries",
+      "point": [
+        -61.000008,
+        14.001974
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry",
+      "zoom": 32
+    },
+    {
+      "countryId": "LIE",
+      "place": "Vaduz",
+      "point": [
+        9.51667,
+        47.133724
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; neutral inset callout visually reviewed",
+      "zoom": 256
+    },
+    {
+      "countryId": "LKA",
+      "place": "Sri Jayawardenepura Kotte",
+      "point": [
+        79.949993,
+        6.900004
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "LSO",
+      "place": "Maseru",
+      "point": [
+        27.483273,
+        -29.316674
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "LTU",
+      "place": "Vilnius",
+      "point": [
+        25.316635,
+        54.683366
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "LUX",
+      "place": "Luxembourg",
+      "point": [
+        6.130003,
+        49.61166
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; neutral inset callout visually reviewed",
+      "zoom": 16
+    },
+    {
+      "countryId": "LVA",
+      "place": "Riga",
+      "point": [
+        24.099965,
+        56.950024
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "MAR",
+      "place": "Fez",
+      "point": [
+        -5.002323,
+        34.056546
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "MCO",
+      "place": "Monaco",
+      "point": [
+        7.42,
+        43.75
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; 2026-10-03: inland offset from the retained place coordinate for polygon-only selection on the generalized 1:50m shoreline/boundary",
+      "referencePoint": [
+        7.406913,
+        43.739646
+      ],
+      "zoom": 1024
+    },
+    {
+      "countryId": "MDA",
+      "place": "Chi\u0219in\u0103u",
+      "point": [
+        28.857711,
+        47.005024
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "MDG",
+      "place": "Antananarivo",
+      "point": [
+        47.514678,
+        -18.914692
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "MDV",
+      "place": "Mal\u00e9",
+      "point": [
+        73.499948,
+        4.166708
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry",
+      "zoom": 256
+    },
+    {
+      "countryId": "MEX",
+      "place": "Mexico City",
+      "point": [
+        -99.132934,
+        19.444388
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "MHL",
+      "place": "Majuro",
+      "point": [
+        171.25,
+        7.078
+      ],
+      "view": "Oceania",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; 2026-10-03: inland offset from the retained place coordinate for polygon-only selection on the generalized 1:50m shoreline/boundary",
+      "referencePoint": [
+        171.38,
+        7.103004
+      ],
+      "zoom": 512
+    },
+    {
+      "countryId": "MKD",
+      "place": "Skopje",
+      "point": [
+        21.433462,
+        42.000006
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "MLI",
+      "place": "Bamako",
+      "point": [
+        -8.001985,
+        12.651961
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "MLT",
+      "place": "Valletta",
+      "point": [
+        14.514711,
+        35.899733
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry",
+      "zoom": 64
+    },
+    {
+      "countryId": "MMR",
+      "place": "Mandalay",
+      "point": [
+        96.083083,
+        21.971934
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "MNE",
+      "place": "Podgorica",
+      "point": [
+        19.266307,
+        42.465973
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "MNG",
+      "place": "Ulaanbaatar",
+      "point": [
+        106.91467,
+        47.918619
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "MOZ",
+      "place": "Nampula",
+      "point": [
+        39.293043,
+        -15.136041
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "MRT",
+      "place": "Nouakchott",
+      "point": [
+        -15.97534,
+        18.086427
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "MUS",
+      "place": "Port Louis",
+      "point": [
+        57.499994,
+        -20.166639
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry",
+      "zoom": 32
+    },
+    {
+      "countryId": "MWI",
+      "place": "Lilongwe",
+      "point": [
+        33.783302,
+        -13.983295
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "MYS",
+      "place": "Kuala Lumpur",
+      "point": [
+        101.698037,
+        3.168612
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "NAM",
+      "place": "Windhoek",
+      "point": [
+        17.083546,
+        -22.570006
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "NER",
+      "place": "Niamey",
+      "point": [
+        2.11471,
+        13.518652
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "NGA",
+      "place": "Kano",
+      "point": [
+        8.518092,
+        12.001923
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "NIC",
+      "place": "Managua",
+      "point": [
+        -86.270438,
+        12.154962
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "NLD",
+      "place": "Amsterdam",
+      "point": [
+        4.914694,
+        52.351915
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "NOR",
+      "place": "Oslo",
+      "point": [
+        10.748033,
+        59.918636
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "NPL",
+      "place": "Kathmandu",
+      "point": [
+        85.314696,
+        27.718638
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "NRU",
+      "place": "Nauru geographic center",
+      "point": [
+        166.916667,
+        -0.533333
+      ],
+      "view": "Oceania",
+      "method": "polygon",
+      "notes": "UN Trusteeship Council Nauru report T/L.129 (1963), https://digitallibrary.un.org/record/4014241/files/T_L.129-EN.pdf: 0\u00b032 S, 166\u00b055 E",
+      "zoom": 256
+    },
+    {
+      "countryId": "NZL",
+      "place": "Christchurch",
+      "point": [
+        172.630023,
+        -43.535022
+      ],
+      "view": "Oceania",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "OMN",
+      "place": "Muscat",
+      "point": [
+        58.593312,
+        23.613325
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "PAK",
+      "place": "Karachi",
+      "point": [
+        66.988063,
+        24.871938
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "PAN",
+      "place": "David",
+      "point": [
+        -82.433325,
+        8.433321
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "PER",
+      "place": "Lima",
+      "point": [
+        -77.052008,
+        -12.046067
+      ],
+      "view": "South America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "PHL",
+      "place": "General Santos",
+      "point": [
+        125.174726,
+        6.110827
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "PLW",
+      "place": "Melekeok",
+      "point": [
+        134.61,
+        7.5
+      ],
+      "view": "Oceania",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; 2026-10-03: inland offset from the retained place coordinate for polygon-only selection on the generalized 1:50m shoreline/boundary",
+      "referencePoint": [
+        134.626549,
+        7.487396
+      ],
+      "zoom": 64
+    },
+    {
+      "countryId": "PNG",
+      "place": "Lae",
+      "point": [
+        146.990035,
+        -6.732988
+      ],
+      "view": "Oceania",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "POL",
+      "place": "Warsaw",
+      "point": [
+        20.998054,
+        52.251947
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "PRK",
+      "place": "Pyongyang",
+      "point": [
+        125.752745,
+        39.021385
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "PRT",
+      "place": "Lisbon",
+      "point": [
+        -9.14,
+        38.75
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; 2026-10-03: inland offset from the retained place coordinate for polygon-only selection on the generalized 1:50m shoreline/boundary",
+      "referencePoint": [
+        -9.146812,
+        38.724669
+      ],
+      "zoom": 8
+    },
+    {
+      "countryId": "PRY",
+      "place": "Asunci\u00f3n",
+      "point": [
+        -57.643451,
+        -25.294457
+      ],
+      "view": "South America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "PSE",
+      "place": "Ramallah",
+      "point": [
+        35.206209,
+        31.902945
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; neutral callout letter visually reviewed in the Canvas inset",
+      "zoom": 16
+    },
+    {
+      "countryId": "QAT",
+      "place": "Doha",
+      "point": [
+        51.532968,
+        25.286556
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "ROU",
+      "place": "Bucharest",
+      "point": [
+        26.098001,
+        44.435318
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "RUS",
+      "place": "Moscow",
+      "point": [
+        37.613577,
+        55.75411
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "RWA",
+      "place": "Kigali",
+      "point": [
+        30.058586,
+        -1.951644
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "SAU",
+      "place": "Riyadh",
+      "point": [
+        46.770796,
+        24.642779
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "SDN",
+      "place": "Khartoum",
+      "point": [
+        32.532233,
+        15.590024
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "SEN",
+      "place": "Kaolack",
+      "point": [
+        -16.10001,
+        14.149975
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "SGP",
+      "place": "Singapore",
+      "point": [
+        103.853875,
+        1.294979
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry",
+      "zoom": 64
+    },
+    {
+      "countryId": "SLB",
+      "place": "Honiara",
+      "point": [
+        159.949766,
+        -9.437994
+      ],
+      "view": "Oceania",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "SLE",
+      "place": "Freetown",
+      "point": [
+        -13.236162,
+        8.471957
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "SLV",
+      "place": "San Salvador",
+      "point": [
+        -89.204987,
+        13.711948
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "SMR",
+      "place": "San Marino",
+      "point": [
+        12.44177,
+        43.936096
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; neutral callout letter visually reviewed in the Canvas inset",
+      "zoom": 256
+    },
+    {
+      "countryId": "SOM",
+      "place": "Mogadishu",
+      "point": [
+        45.364732,
+        2.068627
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "SRB",
+      "place": "Belgrade",
+      "point": [
+        20.466045,
+        44.820591
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "SSD",
+      "place": "Malakal",
+      "point": [
+        31.65599,
+        9.536897
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "STP",
+      "place": "S\u00e3o Tom\u00e9",
+      "point": [
+        6.733325,
+        0.333402
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry",
+      "zoom": 32
+    },
+    {
+      "countryId": "SUR",
+      "place": "Paramaribo",
+      "point": [
+        -55.167031,
+        5.83503
+      ],
+      "view": "South America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "SVK",
+      "place": "Bratislava",
+      "point": [
+        17.116981,
+        48.150018
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "SVN",
+      "place": "Ljubljana",
+      "point": [
+        14.514969,
+        46.055288
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "SWE",
+      "place": "Malm\u00f6",
+      "point": [
+        13.033302,
+        55.583337
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "SWZ",
+      "place": "Mbabane",
+      "point": [
+        31.133335,
+        -26.316651
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "SYC",
+      "place": "Victoria",
+      "point": [
+        55.44999,
+        -4.616632
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry",
+      "zoom": 128
+    },
+    {
+      "countryId": "SYR",
+      "place": "Aleppo",
+      "point": [
+        37.168074,
+        36.231917
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; neutral callout letter visually reviewed in the Canvas inset"
+    },
+    {
+      "countryId": "TCD",
+      "place": "N'Djamena",
+      "point": [
+        15.047203,
+        12.115042
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "TGO",
+      "place": "Atakpam\u00e9",
+      "point": [
+        1.120024,
+        7.530043
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "THA",
+      "place": "Bangkok",
+      "point": [
+        100.514699,
+        13.751945
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "TJK",
+      "place": "Dushanbe",
+      "point": [
+        68.773879,
+        38.560035
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "TKM",
+      "place": "Ashgabat",
+      "point": [
+        58.383299,
+        37.949995
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "TLS",
+      "place": "Dili",
+      "point": [
+        125.579456,
+        -8.559388
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "TON",
+      "place": "Nuku'alofa",
+      "point": [
+        -175.220565,
+        -21.138512
+      ],
+      "view": "Oceania",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry",
+      "zoom": 128
+    },
+    {
+      "countryId": "TTO",
+      "place": "Port-of-Spain",
+      "point": [
+        -61.517031,
+        10.651997
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry",
+      "zoom": 16
+    },
+    {
+      "countryId": "TUN",
+      "place": "Tunis",
+      "point": [
+        10.179678,
+        36.802778
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "TUR",
+      "place": "Ankara",
+      "point": [
+        32.862446,
+        39.929184
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "TUV",
+      "place": "Funafuti",
+      "point": [
+        179.207,
+        -8.51
+      ],
+      "view": "Oceania",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; 2026-10-03: inland offset from the retained place coordinate for polygon-only selection on the generalized 1:50m shoreline/boundary",
+      "referencePoint": [
+        179.216647,
+        -8.516652
+      ],
+      "zoom": 1024
+    },
+    {
+      "countryId": "TZA",
+      "place": "Mwanza",
+      "point": [
+        32.930021,
+        -2.520015
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "UGA",
+      "place": "Kampala",
+      "point": [
+        32.581378,
+        0.318605
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "UKR",
+      "place": "Kyiv",
+      "point": [
+        30.514682,
+        50.435313
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "URY",
+      "place": "Montevideo",
+      "point": [
+        -56.172998,
+        -34.856096
+      ],
+      "view": "South America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "USA",
+      "place": "Los Angeles",
+      "point": [
+        -118.181926,
+        33.991924
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "UZB",
+      "place": "Tashkent",
+      "point": [
+        69.292987,
+        41.313648
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "VAT",
+      "place": "Vatican City",
+      "point": [
+        12.433,
+        41.903
+      ],
+      "view": "Europe",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; 2026-10-03: inland offset from the retained place coordinate for polygon-only selection on the generalized 1:50m shoreline/boundary",
+      "referencePoint": [
+        12.453387,
+        41.903282
+      ],
+      "zoom": 4096
+    },
+    {
+      "countryId": "VCT",
+      "place": "Kingstown",
+      "point": [
+        -61.2,
+        13.18
+      ],
+      "view": "North America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; 2026-10-03: inland offset from the retained place coordinate for polygon-only selection on the generalized 1:50m shoreline/boundary",
+      "referencePoint": [
+        -61.212062,
+        13.148279
+      ],
+      "zoom": 64
+    },
+    {
+      "countryId": "VEN",
+      "place": "Caracas",
+      "point": [
+        -66.918983,
+        10.502944
+      ],
+      "view": "South America",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "VNM",
+      "place": "Ho Chi Minh City",
+      "point": [
+        106.693081,
+        10.781971
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "VUT",
+      "place": "Port Vila",
+      "point": [
+        168.316641,
+        -17.73335
+      ],
+      "view": "Oceania",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry; use zoom 1 to target the island-group marker from Port Vila",
+      "zoom": 16
+    },
+    {
+      "countryId": "WSM",
+      "place": "Apia",
+      "point": [
+        -171.738642,
+        -13.841545
+      ],
+      "view": "Oceania",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry",
+      "zoom": 32
+    },
+    {
+      "countryId": "YEM",
+      "place": "Sanaa",
+      "point": [
+        44.204648,
+        15.356679
+      ],
+      "view": "Asia",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "ZAF",
+      "place": "Johannesburg",
+      "point": [
+        28.028064,
+        -26.168099
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "ZMB",
+      "place": "Lusaka",
+      "point": [
+        28.281382,
+        -15.414698
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    },
+    {
+      "countryId": "ZWE",
+      "place": "Harare",
+      "point": [
+        31.042764,
+        -17.815844
+      ],
+      "view": "Africa",
+      "method": "polygon",
+      "notes": "Natural Earth populated places 5.1.2; independent point layer, not country label/focus geometry"
+    }
+  ]
+}

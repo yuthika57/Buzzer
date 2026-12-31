@@ -1,0 +1,113 @@
+{
+  "format": "buzzer/game",
+  "version": 2,
+  "game": {
+    "title": "Images, choices, and a map clue",
+    "description": "Demonstration using original geometric artwork, transparent media, and a Japan flag drawn for this repository.",
+    "max_players": 150
+  },
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "grading_type": "ACCURACY",
+      "prompt": "Which shape is on the right?",
+      "config": {
+        "options": [
+          "Red square",
+          "Blue circle"
+        ]
+      },
+      "answer_data": {
+        "answer_points": [
+          0,
+          1
+        ]
+      },
+      "time_limit_seconds": 45,
+      "points_value": 1,
+      "media": {
+        "prompt": {
+          "imageId": "shapes",
+          "alt": "A red square on the left and a blue circle on the right."
+        },
+        "options": {
+          "1": {
+            "imageId": "shapes",
+            "alt": "The blue circle is on the right.",
+            "showText": false
+          }
+        }
+      }
+    },
+    {
+      "type": "multi_select",
+      "grading_type": "ACCURACY",
+      "prompt": "Which colors appear in this transparent illustration?",
+      "config": {
+        "options": [
+          "Blue",
+          "Yellow",
+          "Green"
+        ]
+      },
+      "answer_data": {
+        "answer_points": [
+          0.5,
+          0.5,
+          -1
+        ]
+      },
+      "time_limit_seconds": 45,
+      "points_value": 1,
+      "media": {
+        "prompt": {
+          "imageId": "alpha",
+          "alt": "A translucent blue circle and a translucent yellow triangle on a transparent background."
+        },
+        "options": {
+          "0": {
+            "imageId": "alpha",
+            "alt": "Blue circle and yellow triangle.",
+            "showText": true
+          }
+        }
+      }
+    },
+    {
+      "type": "map_selection",
+      "grading_type": "ACCURACY",
+      "prompt": "Select the country whose flag appears above the map.",
+      "config": {
+        "mapVersion": "world-v1"
+      },
+      "answer_data": {
+        "correctCountryId": "JPN"
+      },
+      "time_limit_seconds": 45,
+      "points_value": 1,
+      "media": {
+        "canvas": {
+          "imageId": "flag",
+          "alt": "A white rectangular flag with a red disc in the center."
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "id": "shapes",
+      "mimeType": "image/webp",
+      "dataBase64": "UklGRgIBAABXRUJQVlA4TPYAAAAvP8EsABcgEEh84tjfZheBQEIb7ywbCAmST/wP3rLNf/wLAsgN6NZtWB45CvfpPhyFR+KtWZskQEJO/xH9nwD6r/B781ufA7pK4OMijktdw3ArW8QdljAkZYfIYAekeQPLyQaRwwYo8jyryDyv6LyoYB7KPM1qMs1rOi1qOA008izrkFneoWcRHTgLtPJJWI88Ge/RJxM9eOWhmb/xRRO98LxHn4z1yJOhHj6KaKGj8A49C+uQWdTBw6KBDsNrOs1qMo1qPC5KNM4rOs8qMo8qvEAUaAHLyQaU4xUiRStYRnagSNASdidbkF8prUFxQYuQA0r/dAY="
+    },
+    {
+      "id": "flag",
+      "mimeType": "image/webp",
+      "dataBase64": "UklGRvAAAABXRUJQVlA4TOMAAAAvK8EsAA+w/+/9v8v//McDHMe23TQ4L1WCS1FpqDRKUQksnR853PnCeSai/w7cRlIkL/PeLVV/Ifv7anREnKQNMhQyiJLETCOTj5abLajlZys68tnKDq2ANZEVb10H4FoKuJ6hx8/fEtkw9ojZl7Sy4NS3mX2ZkAv16HMWSMhFDwO8AcWA3IA4QAaUQ1apOA3ZpOI25LDEHkPc+2jpn5EU3ykpvjdNvfVtfY1sfSWp77KtJEBlDyrH2EpOUFajch+VIak8SmVbKidTmRvK71QtQNUVVI0C1TtU7UTVYVRN97/UZAA="
+    },
+    {
+      "id": "alpha",
+      "mimeType": "image/webp",
+      "dataBase64": "UklGRroBAABXRUJQVlA4TK4BAAAv78AsEBcgEEjyB5lgWIFAEsz+bCMIBJIg9keZTSCQhDP2qAHfdZDcgG7dSOIAnNndO5tIFTnvnftJCalCpehIsM3J2I+P1m0XiOj/BIx/wUZm/ngldPny9kLZ8svbJyPLgze+dSTfxt2pZh4fdxemOPHj7ko08yxXnPrpRpSnn+4869zDXWii00yIsiyMsQTGSWaChGO1CsQvd1eORBnFhDnFahU4YUicEkyMf7aLWwVOEBVSlxXayspmq4V5vvJeUhU1WpXXZUWzyFs8vpKadWVaE1XWyntJSV7QrwNaMeusle9LChaB8vlR25YXBIO00la2k+cxxyWFtNJtWSsne5yRbWkra+W9ZBu/Tmkra+X7EkywKJOft215L4EsGm1le3giHDJ5pJVuyxCDx2keGEHEHrSVIRaP9xLAvJxfIAUMImvliGi1iKSVAibC0QYYm3BEEAlgESlgEtnFjHNPnCOCSACLSAGz1SAyRPA4Yp15VAhgthrBo4jFY4jJ44gRPIJYrcaxXyUKCRqDTBqHjGg1aQQyFotixgGvNdDoNV7dihw2IjN/jCqB/ccV"
+    }
+  ]
+}

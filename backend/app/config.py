@@ -1,0 +1,52 @@
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+
+class Settings(BaseSettings):
+    model_config = SettingsConfigDict(env_file=".env", extra="ignore")
+
+    APP_ENV: str = "development"
+
+    DATABASE_URL: str = "mysql+asyncmy://app_user:password@mysql:3306/buzzer"
+    REDIS_URL: str = "redis://redis:6379/0"
+
+    JWT_PRIVATE_KEY: str = ""
+    JWT_PUBLIC_KEY: str = ""
+
+    CORS_ORIGINS: str = (
+        "http://localhost:8080,http://localhost:8000,http://localhost:5173"
+    )
+    MAX_ROOMS: int = 50
+    IMAGE_UPLOAD_BYTES: int = 5 * 1024 * 1024
+    IMAGE_MAX_PIXELS: int = 16_000_000
+    IMAGE_INPUT_EDGE: int = 8192
+    IMAGE_STORED_EDGE: int = 2048
+    IMAGE_STORED_BYTES: int = 2 * 1024 * 1024
+    IMAGE_GAME_COUNT: int = 100
+    IMAGE_GAME_BYTES: int = 20 * 1024 * 1024
+    IMAGE_QUESTION_BYTES: int = 6 * 1024 * 1024
+    IMAGE_BUNDLE_BYTES: int = 32 * 1024 * 1024
+    IMAGE_WORKERS: int = 2
+    FRONTEND_URL: str = "http://localhost:8080"
+
+    # Bootstrap — set once to create the first admin; ignored once an admin exists
+    ADMIN_USERNAME: str = ""
+    ADMIN_PASSWORD: str = ""
+
+    # Stress testing — set to a long random secret to enable rate-limit bypass and
+    # verbose logging. Remove from Portainer when not actively stress-testing.
+    STRESS_TEST_KEY: str = ""
+
+    @property
+    def cors_origins_list(self) -> list[str]:
+        return [o.strip() for o in self.CORS_ORIGINS.split(",")]
+
+    @property
+    def is_development(self) -> bool:
+        return self.APP_ENV == "development"
+
+    @property
+    def is_stress_test_mode(self) -> bool:
+        return bool(self.STRESS_TEST_KEY)
+
+
+settings = Settings()

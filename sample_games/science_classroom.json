@@ -1,0 +1,111 @@
+{
+  "format": "buzzer/game",
+  "version": 1,
+  "game": {
+    "title": "Earth Science: Maps, Measurements, and Water",
+    "description": "An original classroom quiz by Ray Wang. Eight questions review geographic coordinates, the water cycle, erosion, and metric distances using all six question types. Accuracy rounds assess knowledge; two participation rounds invite students to choose a place to study and pose a weather question.",
+    "max_players": 150
+  },
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "grading_type": "ACCURACY",
+      "prompt": "A weather station is at 20 degrees north latitude. Which reference line is used to measure that latitude?",
+      "config": {
+        "options": ["Prime Meridian", "Equator", "Tropic of Capricorn", "Arctic Circle"]
+      },
+      "answer_data": {
+        "answer_points": [0.0, 1.0, 0.0, 0.0]
+      },
+      "time_limit_seconds": 30,
+      "points_value": 1.0
+    },
+    {
+      "type": "true_false",
+      "grading_type": "ACCURACY",
+      "prompt": "A longitude coordinate tells you how far north or south a location is from the Equator.",
+      "config": {},
+      "answer_data": {
+        "answer_points": {"true": 0.0, "false": 1.0}
+      },
+      "time_limit_seconds": 25,
+      "points_value": 1.0
+    },
+    {
+      "type": "fill_in_the_blank",
+      "grading_type": "ACCURACY",
+      "prompt": "After a rain shower, liquid water in a puddle slowly changes into water vapor at its surface. What is this process called?",
+      "config": {
+        "maxLength": 30
+      },
+      "answer_data": {
+        "acceptedAnswers": ["evaporation"],
+        "answerPoints": [1.0],
+        "editDistance": 1
+      },
+      "time_limit_seconds": 40,
+      "points_value": 1.0
+    },
+    {
+      "type": "multi_select",
+      "grading_type": "ACCURACY",
+      "prompt": "Which processes can transport sediment and cause erosion? Select all that apply. Each correct choice earns 1 point; each incorrect choice subtracts 1 point, with a minimum total of 0.",
+      "config": {
+        "options": ["Wind blowing sand", "A compass needle turning", "A river carrying silt", "A glacier dragging rocks", "A thermometer displaying a temperature"]
+      },
+      "answer_data": {
+        "answer_points": [1.0, -1.0, 1.0, 1.0, -1.0]
+      },
+      "time_limit_seconds": 40,
+      "points_value": 3.0
+    },
+    {
+      "type": "ranking",
+      "grading_type": "ACCURACY",
+      "prompt": "A field scientist measures objects at different scales. Arrange these distances from shortest at the top to longest at the bottom.",
+      "config": {
+        "items": ["1 meter", "1 kilometer", "1 centimeter", "1 millimeter"]
+      },
+      "answer_data": {
+        "correctOrder": [3, 2, 0, 1]
+      },
+      "time_limit_seconds": 45,
+      "points_value": 2.0
+    },
+    {
+      "type": "map_selection",
+      "grading_type": "ACCURACY",
+      "prompt": "Locate Brazil on the world map. Select the country, then submit your choice.",
+      "config": {
+        "mapVersion": "world-v1"
+      },
+      "answer_data": {
+        "correctCountryId": "BRA"
+      },
+      "time_limit_seconds": 45,
+      "points_value": 1.0
+    },
+    {
+      "type": "map_selection",
+      "grading_type": "COMPLETENESS",
+      "prompt": "Choose one country whose climate you would like to study. Select it on the map and submit. Any selectable country earns full participation credit.",
+      "config": {
+        "mapVersion": "world-v1"
+      },
+      "answer_data": {},
+      "time_limit_seconds": 45,
+      "points_value": 1.0
+    },
+    {
+      "type": "fill_in_the_blank",
+      "grading_type": "COMPLETENESS",
+      "prompt": "What is one question you would investigate when comparing the weather in two places? Write a short question. Any non-empty response earns full participation credit.",
+      "config": {
+        "maxLength": 160
+      },
+      "answer_data": {},
+      "time_limit_seconds": 60,
+      "points_value": 1.0
+    }
+  ]
+}
